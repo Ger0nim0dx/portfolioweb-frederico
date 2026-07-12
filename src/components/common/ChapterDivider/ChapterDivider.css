@@ -1,0 +1,63 @@
+.chapter-divider {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: end;
+    gap: 1rem 1.5rem;
+    margin-bottom: 4rem;
+    padding-top: 2rem;
+  }
+  
+  .chapter-divider-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: min(180px, 32%);
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      var(--color-primary),
+      transparent
+    );
+  }
+  
+  .chapter-divider-number {
+    grid-row: 1 / span 2;
+    align-self: center;
+    color: rgba(200, 155, 60, 0.14);
+    font-family: var(--font-heading);
+    font-size: clamp(4.5rem, 9vw, 8rem);
+    font-weight: 900;
+    line-height: 0.8;
+  }
+  
+  .chapter-divider-title {
+    color: var(--color-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+  }
+  
+  .chapter-divider-subtitle {
+    color: var(--color-text);
+    font-size: clamp(2.3rem, 4.5vw, 4.5rem);
+    line-height: 0.95;
+  }
+  
+  @media (max-width: 640px) {
+    .chapter-divider {
+      grid-template-columns: 1fr;
+      align-items: start;
+      gap: 0.8rem;
+    }
+  
+    .chapter-divider-number {
+      grid-row: auto;
+      margin-bottom: 0.5rem;
+    }
+  
+    .chapter-divider-subtitle {
+      font-size: clamp(2.2rem, 12vw, 3.5rem);
+    }
+  }

@@ -1,0 +1,231 @@
+@import "./theme.css";
+@import "./hero.css";
+
+/* ======================================================
+   RESET
+====================================================== */
+
+*,
+*::before,
+*::after{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:var(--font-body);
+
+  background:var(--color-background);
+
+  color:var(--color-text);
+
+  line-height:1.6;
+
+  -webkit-font-smoothing:antialiased;
+
+  text-rendering:optimizeLegibility;
+
+}
+
+img{
+
+  display:block;
+
+  max-width:100%;
+
+}
+
+picture{
+  display:block;
+}
+
+button{
+
+  font:inherit;
+
+  cursor:pointer;
+
+  border:none;
+
+  background:none;
+
+}
+
+a{
+
+  color:inherit;
+
+  text-decoration:none;
+
+}
+
+ul{
+  list-style:none;
+}
+
+/* ======================================================
+   LAYOUT
+====================================================== */
+
+.page{
+
+  width:100%;
+
+  overflow:hidden;
+
+}
+
+.container{
+
+  width:min(100% - 48px,var(--container));
+
+  margin-inline:auto;
+
+}
+
+.section{
+
+  padding-block:var(--space-3xl);
+
+}
+
+/* ======================================================
+   TIPOGRAFIA
+====================================================== */
+
+h1,
+h2,
+h3,
+h4{
+
+  font-family:var(--font-heading);
+
+  line-height:1.05;
+
+  font-weight:700;
+
+}
+
+p{
+
+  color:var(--color-text-secondary);
+
+}
+
+/* ======================================================
+   BOTÕES
+====================================================== */
+
+.btn{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:.5rem;
+
+  padding:1rem 2rem;
+
+  border-radius:999px;
+
+  transition:var(--transition);
+
+  font-weight:600;
+
+}
+
+.btn-primary{
+
+  background:var(--color-primary);
+
+  color:#111;
+
+}
+
+.btn-primary:hover{
+
+  background:var(--color-primary-light);
+
+}
+
+.btn-secondary{
+
+  border:1px solid var(--color-border);
+
+}
+
+.btn-secondary:hover{
+
+  background:rgba(255,255,255,.05);
+
+}
+
+/* ======================================================
+   HEADING
+====================================================== */
+
+.heading{
+
+  max-width:760px;
+
+}
+
+.heading-center{
+
+  text-align:center;
+
+  margin-inline:auto;
+
+}
+
+.heading-eyebrow{
+
+  color:var(--color-primary);
+
+  text-transform:uppercase;
+
+  letter-spacing:.25rem;
+
+  font-size:.8rem;
+
+  margin-bottom:1rem;
+
+}
+
+.heading-title{
+
+  font-size:clamp(2.5rem,6vw,5rem);
+
+  margin-bottom:1.5rem;
+
+}
+
+.heading-text{
+
+  font-size:1.15rem;
+
+}
+
+/* ======================================================
+   CARDS
+====================================================== */
+
+.card{
+
+  background:var(--color-surface);
+
+  border:1px solid var(--color-border);
+
+  border-radius:var(--radius-lg);
+
+  box-shadow:var(--shadow-card);
+
+}

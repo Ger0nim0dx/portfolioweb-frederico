@@ -1,0 +1,405 @@
+/* ======================================================
+   HERO
+====================================================== */
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--color-background);
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(11, 17, 32, 0.98) 0%,
+      rgba(11, 17, 32, 0.92) 42%,
+      rgba(11, 17, 32, 0.7) 68%,
+      rgba(11, 17, 32, 0.94) 100%
+    );
+}
+
+.hero-glow {
+  position: absolute;
+  z-index: -2;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.hero-glow-primary {
+  top: 12%;
+  right: -7rem;
+  width: 30rem;
+  height: 30rem;
+  background: rgba(200, 155, 60, 0.26);
+  animation: heroGlow 7s ease-in-out infinite alternate;
+}
+
+.hero-glow-secondary {
+  bottom: -10rem;
+  left: -8rem;
+  width: 25rem;
+  height: 25rem;
+  background: rgba(40, 78, 130, 0.32);
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero-grid {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr);
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  padding-block: 7rem 6rem;
+}
+
+.hero-content {
+  max-width: 850px;
+  animation: heroContentIn 0.9s ease both;
+}
+
+.hero-eyebrow {
+  margin-bottom: 0.65rem;
+  color: var(--color-text-secondary);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.hero-name {
+  margin-bottom: 1.7rem;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+  font-size: clamp(4.6rem, 8.3vw, 8.7rem);
+  font-weight: 900;
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+}
+
+.hero-title-accent {
+  color: var(--color-primary);
+}
+
+.hero-intro {
+  max-width: 680px;
+  margin-bottom: 2rem;
+  color: var(--color-text-secondary);
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  line-height: 1.7;
+}
+
+.hero-disciplines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2.7rem;
+}
+
+.hero-disciplines li {
+  padding: 0.55rem 1.05rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  transition:
+    border-color var(--transition),
+    color var(--transition),
+    transform var(--transition),
+    background var(--transition);
+}
+
+.hero-disciplines li:hover {
+  transform: translateY(-2px);
+  border-color: rgba(200, 155, 60, 0.5);
+  background: rgba(200, 155, 60, 0.08);
+  color: var(--color-primary-light);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero-actions .btn {
+  min-width: 138px;
+}
+
+.hero-actions .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* ======================================================
+   RETRATO
+====================================================== */
+
+.hero-portrait {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  animation: heroPortraitIn 1s 0.15s ease both;
+}
+
+.hero-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 12% 5% 8%;
+  border-radius: 50%;
+  background: rgba(200, 155, 60, 0.23);
+  filter: blur(60px);
+}
+
+.hero-portrait-frame {
+  position: relative;
+  width: min(430px, 100%);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow:
+    0 35px 90px rgba(0, 0, 0, 0.42),
+    0 0 0 1px rgba(200, 155, 60, 0.05);
+  transition:
+    transform 0.6s ease,
+    border-color 0.6s ease;
+}
+
+.hero-portrait-frame:hover {
+  transform: translateY(-8px);
+  border-color: rgba(200, 155, 60, 0.38);
+}
+
+.hero-portrait-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.02);
+  transition: transform 0.9s ease;
+}
+
+.hero-portrait-frame:hover .hero-portrait-image {
+  transform: scale(1.07);
+}
+
+.hero-portrait-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(11, 17, 32, 0.92), transparent 50%),
+    linear-gradient(to right, transparent 65%, rgba(200, 155, 60, 0.07));
+}
+
+.hero-portrait-caption {
+  position: absolute;
+  right: 1.6rem;
+  bottom: 1.6rem;
+  left: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.hero-portrait-caption span {
+  color: var(--color-text-secondary);
+  font-size: 0.78rem;
+}
+
+.hero-portrait-caption strong {
+  color: var(--color-text);
+  font-size: 1rem;
+}
+
+.hero-portrait-mark {
+  position: absolute;
+  top: -1.5rem;
+  right: -2rem;
+  color: rgba(200, 155, 60, 0.19);
+  font-family: var(--font-body);
+  font-size: clamp(4rem, 7vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* ======================================================
+   INDICADOR DE SCROLL
+====================================================== */
+
+.hero-scroll {
+  position: absolute;
+  bottom: 1.8rem;
+  left: 50%;
+  z-index: 3;
+  transform: translateX(-50%);
+  color: var(--color-text-muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.28rem;
+  text-transform: uppercase;
+}
+
+.hero-scroll::after {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 3rem;
+  margin: 0.75rem auto 0;
+  background: linear-gradient(var(--color-primary), transparent);
+  animation: scrollLine 1.7s ease-in-out infinite;
+}
+
+/* ======================================================
+   ANIMAÇÕES
+====================================================== */
+
+@keyframes heroContentIn {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroPortraitIn {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes heroGlow {
+  from {
+    transform: scale(0.9) translateY(-10px);
+  }
+
+  to {
+    transform: scale(1.08) translateY(15px);
+  }
+}
+
+@keyframes scrollLine {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scaleY(0.7);
+    transform-origin: top;
+  }
+
+  50% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+/* ======================================================
+   RESPONSIVIDADE
+====================================================== */
+
+@media (max-width: 980px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    padding-block: 7rem 5rem;
+  }
+
+  .hero-content {
+    max-width: 760px;
+  }
+
+  .hero-portrait {
+    order: -1;
+  }
+
+  .hero-portrait-frame {
+    width: min(380px, 82vw);
+    aspect-ratio: 1 / 1.08;
+  }
+
+  .hero-title {
+    font-size: clamp(3.7rem, 14vw, 6rem);
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-grid {
+    padding-block: 4rem;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.68rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3.15rem, 16vw, 4.8rem);
+    line-height: 0.88;
+  }
+
+  .hero-intro {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-portrait-mark {
+    right: -0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .hero-portrait,
+  .hero-glow-primary,
+  .hero-scroll::after {
+    animation: none;
+  }
+
+  .hero-portrait-frame,
+  .hero-portrait-image,
+  .hero-actions .btn,
+  .hero-disciplines li {
+    transition: none;
+  }
+}

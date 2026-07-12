@@ -1,0 +1,273 @@
+/* ======================================================
+   GASTRONOMY
+====================================================== */
+
+.gastronomy {
+    position: relative;
+    overflow: hidden;
+    padding-block: var(--space-3xl);
+    background:
+      radial-gradient(
+        circle at 10% 85%,
+        rgba(200, 155, 60, 0.1),
+        transparent 34%
+      ),
+      linear-gradient(
+        180deg,
+        var(--color-background),
+        #111827 55%,
+        var(--color-background)
+      );
+  }
+  
+  .gastronomy-background-number {
+    position: absolute;
+    top: 5rem;
+    right: -1rem;
+    color: rgba(200, 155, 60, 0.035);
+    font-family: var(--font-heading);
+    font-size: clamp(15rem, 30vw, 34rem);
+    font-weight: 900;
+    line-height: 0.8;
+    pointer-events: none;
+    user-select: none;
+  }
+  
+  .gastronomy-layout {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .gastronomy-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 0.72fr);
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 5rem;
+  }
+  
+  .gastronomy-kicker {
+    grid-column: 1 / -1;
+    margin-bottom: -2rem;
+    color: var(--color-primary);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+  }
+  
+  .gastronomy-title {
+    font-size: clamp(3rem, 5.7vw, 5.8rem);
+    line-height: 0.94;
+  }
+  
+  .gastronomy-title span {
+    display: block;
+    color: var(--color-primary);
+  }
+  
+  .gastronomy-intro {
+    max-width: 620px;
+    font-size: 1.12rem;
+    line-height: 1.9;
+  }
+  
+  .gastronomy-quote {
+    grid-column: 2;
+    margin-top: -1.5rem;
+    padding-left: 1.4rem;
+    border-left: 2px solid var(--color-primary);
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-style: italic;
+    line-height: 1.55;
+  }
+  
+  /* ======================================================
+     GALERIA
+  ====================================================== */
+  
+  .gastronomy-gallery {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-rows: repeat(2, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .gastronomy-item {
+    position: relative;
+    min-height: 320px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-soft);
+    isolation: isolate;
+    transition:
+      transform 0.5s ease,
+      box-shadow 0.5s ease,
+      border-color 0.5s ease;
+  }
+  
+  .gastronomy-item:hover {
+    transform: translateY(-7px);
+    border-color: rgba(200, 155, 60, 0.38);
+    box-shadow: var(--shadow-card);
+  }
+  
+  .gastronomy-item-1 {
+    grid-row: 1 / 3;
+    min-height: 680px;
+  }
+  
+  .gastronomy-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.9s ease;
+  }
+  
+  .gastronomy-item-3 .gastronomy-image {
+    object-fit: contain;
+    padding: 2rem;
+    background:
+      radial-gradient(
+        circle at center,
+        rgba(200, 155, 60, 0.1),
+        transparent 62%
+      ),
+      var(--color-surface-light);
+  }
+  
+  .gastronomy-item:hover .gastronomy-image {
+    transform: scale(1.055);
+  }
+  
+  .gastronomy-item-3:hover .gastronomy-image {
+    transform: scale(1.025);
+  }
+  
+  .gastronomy-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+      linear-gradient(
+        to top,
+        rgba(11, 17, 32, 0.97) 0%,
+        rgba(11, 17, 32, 0.7) 32%,
+        rgba(11, 17, 32, 0.05) 72%
+      );
+  }
+  
+  .gastronomy-item-3 .gastronomy-overlay {
+    background:
+      linear-gradient(
+        to top,
+        rgba(11, 17, 32, 0.98) 0%,
+        rgba(11, 17, 32, 0.7) 38%,
+        transparent 72%
+      );
+  }
+  
+  .gastronomy-content {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    padding: clamp(1.5rem, 3vw, 2.5rem);
+  }
+  
+  .gastronomy-number {
+    display: inline-block;
+    margin-bottom: 0.9rem;
+    color: var(--color-primary);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+  }
+  
+  .gastronomy-content h3 {
+    margin-bottom: 0.75rem;
+    color: var(--color-text);
+    font-size: clamp(1.8rem, 3vw, 3rem);
+    line-height: 1;
+  }
+  
+  .gastronomy-item-2 h3,
+  .gastronomy-item-3 h3 {
+    font-size: clamp(1.6rem, 2.2vw, 2.2rem);
+  }
+  
+  .gastronomy-content p {
+    max-width: 580px;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+  }
+  
+  /* ======================================================
+     RESPONSIVIDADE
+  ====================================================== */
+  
+  @media (max-width: 980px) {
+    .gastronomy-header {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  
+    .gastronomy-kicker,
+    .gastronomy-quote {
+      grid-column: auto;
+    }
+  
+    .gastronomy-quote {
+      margin-top: 0;
+    }
+  
+    .gastronomy-gallery {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto;
+    }
+  
+    .gastronomy-item-1 {
+      grid-row: auto;
+      min-height: 560px;
+    }
+  
+    .gastronomy-item-2,
+    .gastronomy-item-3 {
+      min-height: 430px;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .gastronomy {
+      padding-block: var(--space-2xl);
+    }
+  
+    .gastronomy-header {
+      margin-bottom: 3rem;
+    }
+  
+    .gastronomy-item-1,
+    .gastronomy-item-2,
+    .gastronomy-item-3 {
+      min-height: 440px;
+    }
+  
+    .gastronomy-background-number {
+      top: 8rem;
+      right: -2rem;
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .gastronomy-item,
+    .gastronomy-image {
+      transition: none;
+    }
+  }

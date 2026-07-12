@@ -1,0 +1,149 @@
+/* ======================================================
+   EXPORTAÇÃO / IMPRESSÃO EM PDF
+====================================================== */
+
+@page {
+    size: A4;
+    margin: 14mm;
+  }
+  
+  @media print {
+    html {
+      scroll-behavior: auto;
+    }
+  
+    body {
+      background: #ffffff !important;
+      color: #111827 !important;
+      font-size: 10pt;
+    }
+  
+    .navbar,
+    .hero-scroll,
+    .btn,
+    .future-actions,
+    .project-actions {
+      display: none !important;
+    }
+  
+    .page {
+      overflow: visible;
+    }
+  
+    section,
+    .section {
+      min-height: auto !important;
+      padding: 18mm 0 !important;
+      background: #ffffff !important;
+      color: #111827 !important;
+      break-inside: avoid;
+    }
+  
+    .container {
+      width: 100% !important;
+      max-width: none !important;
+    }
+  
+    h1,
+    h2,
+    h3,
+    h4,
+    strong {
+      color: #111827 !important;
+    }
+  
+    p,
+    span,
+    blockquote {
+      color: #374151 !important;
+    }
+  
+    img {
+      max-height: 150mm;
+      object-fit: contain !important;
+      filter: none !important;
+    }
+  
+    .hero {
+      min-height: auto !important;
+      padding-top: 10mm !important;
+    }
+  
+    .hero-grid,
+    .knowledge-grid,
+    .technology-layout,
+    .future-layout,
+    .project-feature {
+      grid-template-columns: 1fr !important;
+    }
+  
+    .hero-portrait-frame,
+    .knowledge-image,
+    .culture-story,
+    .gastronomy-item,
+    .technology-github,
+    .project-feature,
+    .future-card,
+    .knowledge-card {
+      box-shadow: none !important;
+      border: 1px solid #d1d5db !important;
+      background: #ffffff !important;
+    }
+  
+    .hero-glow,
+    .hero-backdrop,
+    .culture-background-number,
+    .gastronomy-background-number,
+    .technology-background-number,
+    .projects-background-number,
+    .timeline-background-number,
+    .future-background-number,
+    .project-visual-glow,
+    .technology-github-glow {
+      display: none !important;
+    }
+  
+    .hero-title-accent,
+    .knowledge-title span,
+    .culture-title span,
+    .gastronomy-title span,
+    .technology-title span,
+    .projects-title span,
+    .timeline-title span,
+    .future-title span,
+    .chapter-divider-title,
+    .chapter-divider-number {
+      color: #9a6b17 !important;
+    }
+  
+    .culture-editorial-grid,
+    .gastronomy-gallery {
+      display: block !important;
+    }
+  
+    .culture-story,
+    .gastronomy-item {
+      min-height: 90mm !important;
+      margin-bottom: 8mm;
+      page-break-inside: avoid;
+    }
+  
+    .timeline-item {
+      grid-template-columns: 28mm 1fr !important;
+      page-break-inside: avoid;
+    }
+  
+    .timeline-marker {
+      display: none !important;
+    }
+  
+    a {
+      color: #111827 !important;
+      text-decoration: none !important;
+    }
+  
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
