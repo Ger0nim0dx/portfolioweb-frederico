@@ -52,7 +52,7 @@
   
   .cv-sheet {
     display: grid;
-    grid-template-columns: 64mm 1fr;
+    grid-template-columns: 62mm 1fr;
     width: 210mm;
     min-height: 297mm;
     margin: 0 auto 2rem;
@@ -68,8 +68,8 @@
   .cv-sidebar {
     display: flex;
     flex-direction: column;
-    gap: 1.7rem;
-    padding: 15mm 9mm;
+    gap: 1.45rem;
+    padding: 14mm 8mm;
     background:
       linear-gradient(
         180deg,
@@ -89,7 +89,7 @@
   .cv-header-kicker,
   .cv-section > h3 {
     color: #c89b3c;
-    font-size: 0.68rem;
+    font-size: 0.64rem;
     font-weight: 800;
     letter-spacing: 0.2em;
     text-transform: uppercase;
@@ -99,7 +99,7 @@
     margin-top: 0.75rem;
     color: #ffffff;
     font-family: var(--font-body);
-    font-size: 1.85rem;
+    font-size: 1.95rem;
     line-height: 1.04;
   }
   
@@ -133,7 +133,7 @@
   }
   
   .cv-sidebar-section a:hover {
-    color: #f1c66c;
+    color: #ffe29a;
   }
   
   .cv-sidebar-skills {
@@ -153,7 +153,7 @@
   
   .cv-sidebar-skill-group h3 {
     margin-bottom: 0.35rem;
-    color: #f1c66c;
+    color: #ffe29a;
     font-family: var(--font-body);
     font-size: 0.7rem;
     letter-spacing: 0.04em;
@@ -170,7 +170,7 @@
   ====================================================== */
   
   .cv-main {
-    padding: 15mm 14mm;
+    padding: 14mm 14mm;
   }
   
   .cv-header,
@@ -199,7 +199,7 @@
   }
   
   .cv-section {
-    margin-bottom: 1.55rem;
+    margin-bottom: 1.35rem;
   }
   
   .cv-section > h3 {
@@ -402,7 +402,7 @@
   
   .cv-projects {
     display: grid;
-    gap: 0.95rem;
+    gap: 0.82rem;
   }
   
   .cv-project,
@@ -471,7 +471,7 @@
     align-items: flex-end;
     justify-content: space-between;
     gap: 1rem;
-    margin-top: 1.5rem;
+    margin-top: 1.9rem;
     padding-top: 0.9rem;
     border-top: 1px solid #dfe3e8;
   }
@@ -543,3 +543,281 @@
       text-align: left;
     }
   }
+
+/* ======================================================
+   AJUSTES EDITORIAIS FINAIS
+====================================================== */
+
+.cv-training-list {
+  gap: 0.55rem !important;
+  padding-left: 0 !important;
+  border-left: 0 !important;
+}
+
+.cv-training-item {
+  min-height: 3.2rem;
+  padding: 0.58rem 0.72rem !important;
+  border: 1px solid #e5e9ef !important;
+  border-radius: 0.55rem;
+  background: #ffffff;
+}
+
+.cv-training-item::before {
+  display: none !important;
+}
+
+.cv-training-item:nth-last-child(-n + 2) {
+  border-bottom: 1px solid #e5e9ef !important;
+}
+
+.cv-footer {
+  margin-top: 2rem;
+}
+
+.cv-footer p {
+  font-size: 0.86rem;
+}
+
+.cv-footer span,
+.cv-footer a {
+  font-size: 0.68rem;
+}
+
+
+
+/* ======================================================
+   PALETA FINAL DA SIDEBAR
+   Mantém estas regras no fim do ficheiro.
+   Aplicam-se no ecrã e também na exportação PDF.
+====================================================== */
+
+.cv-page .cv-sheet .cv-sidebar {
+  background-color: #123f4d !important;
+  background-image: linear-gradient(
+    180deg,
+    #123f4d 0%,
+    #0f3541 100%
+  ) !important;
+  color: #f8fafc !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-name {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-label,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section > h2 {
+  color: #ffd166 !important;
+  -webkit-text-fill-color: #ffd166 !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-role {
+  color: #f4f8fa !important;
+  -webkit-text-fill-color: #f4f8fa !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section p,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section a,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section strong {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group > h3 {
+  color: #ffe29a !important;
+  -webkit-text-fill-color: #ffe29a !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group p {
+  color: #eef5f7 !important;
+  -webkit-text-fill-color: #eef5f7 !important;
+  opacity: 1 !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-identity {
+  border-bottom-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group {
+  border-bottom-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.cv-page .cv-sheet .cv-sidebar a:hover {
+  color: #fff0b3 !important;
+  -webkit-text-fill-color: #fff0b3 !important;
+}
+
+/* ======================================================
+   EXPORTAÇÃO PDF
+====================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  body,
+  .cv-page,
+  .cv-sheet,
+  .cv-sidebar,
+  .cv-main,
+  .cv-page * {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  .cv-toolbar,
+  .navbar,
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-page {
+    width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .cv-page .cv-sheet {
+    width: 210mm !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+
+  .cv-page .cv-sheet:last-child {
+    break-after: auto !important;
+    page-break-after: auto !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar {
+    background-color: #123f4d !important;
+    background-image: linear-gradient(
+      180deg,
+      #123f4d 0%,
+      #0f3541 100%
+    ) !important;
+    color: #f8fafc !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-name {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-label,
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section > h2 {
+    color: #ffd166 !important;
+    -webkit-text-fill-color: #ffd166 !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-role {
+    color: #f4f8fa !important;
+    -webkit-text-fill-color: #f4f8fa !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section p,
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section a,
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section strong {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group > h3 {
+    color: #ffe29a !important;
+    -webkit-text-fill-color: #ffe29a !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group p {
+    color: #eef5f7 !important;
+    -webkit-text-fill-color: #eef5f7 !important;
+  }
+
+  .cv-section,
+  .cv-project,
+  .cv-experience,
+  .cv-publication,
+  .cv-education-feature,
+  .cv-training-item,
+  .cv-footer {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+
+/* ======================================================
+   REFORÇO DE CONTRASTE PARA IMPRESSÃO
+====================================================== */
+
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-name,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-label,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section > h2,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group > h3,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-role,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section p,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section a,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-section strong,
+.cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group p {
+  text-shadow: 0 0 0.01px currentColor;
+}
+
+@media print {
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-name {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-label,
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section > h2 {
+    color: #ffd166 !important;
+    -webkit-text-fill-color: #ffd166 !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group > h3 {
+    color: #ffe29a !important;
+    -webkit-text-fill-color: #ffe29a !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-role {
+    color: #f4f8fa !important;
+    -webkit-text-fill-color: #f4f8fa !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section p,
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section a,
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-section strong {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+  }
+
+  .cv-page .cv-sheet .cv-sidebar .cv-sidebar-skill-group p {
+    color: #eef5f7 !important;
+    -webkit-text-fill-color: #eef5f7 !important;
+  }
+}

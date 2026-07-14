@@ -602,3 +602,372 @@
       margin-top: 0.6rem;
     }
   }
+
+/* ======================================================
+   IMPRESSÃO PDF — CORREÇÃO DEFINITIVA
+   Este bloco deve permanecer no FINAL do ficheiro.
+====================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  body {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  .navbar,
+  .cv-toolbar,
+  .letter-print-button {
+    display: none !important;
+  }
+
+  .letter-page,
+  .letter-document {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    max-width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #f8f9fb !important;
+    box-shadow: none !important;
+  }
+
+  /*
+   * Neutraliza regras gerais do portefólio que aplicam
+   * page-break/break-before às tags <section>.
+   */
+  .letter-page section,
+  .letter-page .section,
+  .letter-document section,
+  .letter-content,
+  .letter-body,
+  .letter-section {
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    break-before: auto !important;
+    page-break-before: auto !important;
+    break-after: auto !important;
+    page-break-after: auto !important;
+  }
+
+  /* CAPA — ocupa apenas a primeira página */
+  .letter-cover {
+    position: relative !important;
+    display: grid !important;
+    grid-template-rows: auto 1fr auto !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    max-height: 297mm !important;
+    box-sizing: border-box !important;
+    padding: 14mm 16mm 11mm !important;
+    overflow: hidden !important;
+    background:
+      radial-gradient(
+        circle at 82% 22%,
+        rgba(200, 155, 60, 0.11),
+        transparent 28%
+      ),
+      #f8f9fb !important;
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+
+  .letter-cover-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    gap: 8mm !important;
+    padding-bottom: 6mm !important;
+  }
+
+  .letter-cover-meta {
+    align-items: flex-end !important;
+    text-align: right !important;
+  }
+
+  .letter-cover-number {
+    top: 9mm !important;
+    right: 8mm !important;
+    font-size: 7rem !important;
+  }
+
+  .letter-cover-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.35fr) minmax(52mm, 0.65fr) !important;
+    gap: 12mm !important;
+    align-items: center !important;
+    padding: 7mm 0 5mm !important;
+  }
+
+  .letter-cover-copy {
+    min-width: 0 !important;
+    overflow: visible !important;
+  }
+
+  .letter-kicker {
+    margin-bottom: 4mm !important;
+    font-size: 0.58rem !important;
+  }
+
+  .letter-cover h1 {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 3.1rem !important;
+    line-height: 0.94 !important;
+  }
+
+  .letter-cover-quote {
+    margin-top: 8mm !important;
+    padding: 4mm 0 4mm 5mm !important;
+  }
+
+  .letter-cover-quote p {
+    font-size: 0.9rem !important;
+    line-height: 1.4 !important;
+  }
+
+  .letter-cover-quote strong {
+    margin-top: 3mm !important;
+    font-size: 0.72rem !important;
+  }
+
+  .letter-cover-portrait {
+    width: 100% !important;
+    max-width: 62mm !important;
+    min-height: 0 !important;
+    height: 112mm !important;
+    margin: 0 0 0 auto !important;
+  }
+
+  .letter-cover-portrait img {
+    width: 100% !important;
+    height: 112mm !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  .letter-cover-footer {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding-top: 5mm !important;
+  }
+
+  /* CONTEÚDO — começa imediatamente na página 2 */
+  .letter-content {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    box-sizing: border-box !important;
+    padding: 9mm 15mm 11mm !important;
+    background: #f8f9fb !important;
+    overflow: visible !important;
+  }
+
+  .letter-content-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    padding-bottom: 3.5mm !important;
+  }
+
+  .letter-content-header > span {
+    font-size: 2.6rem !important;
+  }
+
+  .letter-salutation {
+    margin-top: 4mm !important;
+  }
+
+  .letter-salutation p {
+    font-size: 0.76rem !important;
+  }
+
+  .letter-introduction-block {
+    max-width: none !important;
+    margin: 3.5mm 0 5mm !important;
+    padding: 3.5mm 0 !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .letter-introduction-block p {
+    font-size: 0.7rem !important;
+    line-height: 1.45 !important;
+  }
+
+  .letter-introduction-block strong {
+    margin-top: 2mm !important;
+    font-size: 0.98rem !important;
+    line-height: 1.3 !important;
+  }
+
+  .letter-body {
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  /*
+   * Cada secção pode continuar na página seguinte.
+   * O título fica unido ao início do respetivo texto.
+   */
+  .letter-section {
+    display: grid !important;
+    grid-template-columns: 38mm minmax(0, 1fr) !important;
+    gap: 7mm !important;
+    align-items: start !important;
+    margin: 0 0 4.5mm !important;
+    padding: 0 0 4.5mm !important;
+    overflow: visible !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .letter-section:first-child {
+    break-before: auto !important;
+    page-break-before: auto !important;
+  }
+
+  .letter-section-heading {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .letter-section-heading span {
+    margin-bottom: 1.3mm !important;
+    font-size: 0.54rem !important;
+  }
+
+  .letter-section-keyword {
+    margin-bottom: 1.6mm !important;
+    font-size: 1.04rem !important;
+  }
+
+  .letter-section-heading h2 {
+    font-size: 0.87rem !important;
+    line-height: 1.16 !important;
+  }
+
+  .letter-section-content {
+    min-width: 0 !important;
+    max-width: none !important;
+    overflow: visible !important;
+  }
+
+  .letter-section-content p {
+    font-size: 0.655rem !important;
+    line-height: 1.43 !important;
+    orphans: 3 !important;
+    widows: 3 !important;
+  }
+
+  .letter-section-content p + p {
+    margin-top: 2.2mm !important;
+  }
+
+  /*
+   * Mantém os blocos finais inteiros. A compactação acima
+   * cria espaço suficiente para não cortar a conclusão.
+   */
+  .letter-conclusion,
+  .letter-portfolio-callout,
+  .letter-signature {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .letter-conclusion {
+    margin-top: 4mm !important;
+    padding: 4.5mm 5.5mm !important;
+  }
+
+  .letter-conclusion-number {
+    top: 2mm !important;
+    right: 4mm !important;
+    font-size: 4rem !important;
+  }
+
+  .letter-conclusion p {
+    max-width: none !important;
+    font-size: 0.76rem !important;
+    line-height: 1.38 !important;
+  }
+
+  .letter-conclusion p + p {
+    margin-top: 2mm !important;
+  }
+
+  .letter-portfolio-callout {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+    gap: 6mm !important;
+    margin-top: 4mm !important;
+    padding: 4.5mm 5.5mm !important;
+    background: #0b1020 !important;
+    color: #ffffff !important;
+  }
+
+  .letter-portfolio-callout h2 {
+    font-size: 1.16rem !important;
+    color: #ffffff !important;
+  }
+
+  .letter-portfolio-callout > div > p:last-child {
+    margin-top: 1.2mm !important;
+    font-size: 0.61rem !important;
+    line-height: 1.36 !important;
+    color: rgba(255, 255, 255, 0.72) !important;
+  }
+
+  .letter-callout-label,
+  .letter-portfolio-callout a {
+    color: #f1c66c !important;
+  }
+
+  .letter-signature {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-end !important;
+    justify-content: space-between !important;
+    margin-top: 4mm !important;
+    padding-top: 3.5mm !important;
+  }
+
+  .letter-signature > div:first-child p {
+    margin-bottom: 2mm !important;
+  }
+
+  .letter-signature-mark {
+    align-items: flex-end !important;
+    text-align: right !important;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

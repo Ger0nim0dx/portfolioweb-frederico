@@ -5,72 +5,76 @@ const timelineItems = [
   {
     year: '2001–2002',
     title: 'Associação de Estudantes',
-    text: 'Vice-presidente da Associação de Estudantes da Escola Secundária de Alijó, numa primeira experiência de participação cívica, representação e liderança.',
+    text: 'Vice-presidente da Associação de Estudantes da Escola Secundária de Alijó, desenvolvendo competências de liderança, organização e trabalho em equipa.',
   },
   {
     year: '2012',
-    title: 'Ciências da Informação',
-    text: 'Conclusão da licenciatura em Ciências da Informação e da Documentação, com foco em bibliotecas, documentação, educação e leitura.',
+    title: 'Universidade Aberta',
+    text: 'Conclusão da Licenciatura em Ciências da Informação e da Documentação (15 valores), desenvolvendo competências em sistemas de informação, organização do conhecimento e aprendizagem em e-learning através da plataforma Moodle.',
   },
   {
     year: '2013–2015',
-    title: 'Biblioteca e Cultura',
-    text: 'Promoção da leitura, dinamização cultural e contacto direto com públicos e comunidades em contexto de biblioteca.',
-  },
-  {
-    year: '2014–2015',
-    title: 'Escrita e Projetos Editoriais',
-    text: 'Participação em projetos de escrita, publicação e intervenção cultural, ligando palavra, criatividade e cidadania.',
+    title: 'Bibliotecas e Informação',
+    text: 'Promoção da leitura, gestão documental e mediação da informação, reforçando competências de análise, organização e comunicação.',
   },
   {
     year: '2016–2017',
-    title: 'Curso Intensivo de Cozinha',
-    text: 'Formação na ACPP, articulando técnica, planeamento, produção, estética e experiência gastronómica.',
+    title: 'ACPP – Cozinha Profissional',
+    text: 'Formação intensiva em cozinha profissional, adquirindo experiência em planeamento, gestão operacional, controlo de qualidade e otimização de processos.',
   },
   {
     year: '2019–Presente',
     title: 'Formação Profissional',
-    text: 'Conceção de conteúdos, recursos pedagógicos e formação de adultos em áreas digitais, alimentação, gestão e documentação.',
+    text: 'Desenvolvimento de conteúdos, recursos pedagógicos e formação de adultos em áreas técnicas, digitais e organizacionais.',
   },
   {
     year: '2022–2026',
-    title: 'FredFood',
-    text: 'Gestão operacional, fotografia gastronómica, branding, redes sociais e produção de conteúdos digitais.',
+    title: 'Gestão Operacional',
+    text: 'Responsabilidade pela gestão de stocks, software de restauração, controlo de custos, produção e melhoria contínua de processos.',
+  },
+  {
+    year: '2025–2026',
+    title: 'Desenvolvimento Web',
+    text: 'Aprendizagem autónoma de HTML, CSS, JavaScript, React, Python, SQL, Git, GitHub, Vercel, Supabase e Inteligência Artificial aplicada ao desenvolvimento de software.',
   },
   {
     year: '2026',
-    title: 'Web, IA e Multimédia',
-    text: 'Desenvolvimento de aplicações em React, exploração de inteligência artificial e candidatura ao Mestrado em Tecnologia Multimédia.',
+    title: 'Plataforma para IPSS',
+    text: 'Conceção de uma aplicação web para gestão de refeições, ementas, stocks, custos, relatórios e automatização com Inteligência Artificial, consolidando a transição para a Engenharia Informática.',
+  },
+  {
+    year: '2026',
+    title: 'Próximo passo',
+    text: 'Candidatura ao Mestrado em Engenharia Informática e Tecnologia Web, procurando consolidar cientificamente as competências adquiridas através da experiência profissional e do desenvolvimento de projetos.',
   },
 ]
 
 export default function Timeline() {
   return (
     <section className="timeline section" id="percurso">
-      <div className="timeline-background-number" aria-hidden="true">
-        06
-      </div>
+      <div className="timeline-background-number" aria-hidden="true">06</div>
 
       <Container>
         <ChapterDivider
           number="06"
           title="Capítulo VI"
-          subtitle="Percurso"
+          subtitle="Evolução do Percurso"
         />
 
         <header className="timeline-header">
           <p className="timeline-kicker">
-            Uma evolução construída por etapas
+            Cada etapa preparou a seguinte
           </p>
 
           <h2 className="timeline-title">
-            O percurso não foi linear.
-            <span> Foi acumulativo.</span>
+            O percurso não mudou.
+            <span> Evoluiu.</span>
           </h2>
 
           <p className="timeline-intro">
-            Cada experiência acrescentou uma nova linguagem: informação,
-            cultura, escrita, gastronomia, formação, imagem e tecnologia.
+            Da organização da informação ao desenvolvimento de software, cada
+            experiência acrescentou competências que hoje convergem naturalmente
+            para a Engenharia Informática e Tecnologia Web.
           </p>
         </header>
 
@@ -81,9 +85,7 @@ export default function Timeline() {
                 <span>{String(index + 1).padStart(2, '0')}</span>
               </div>
 
-              <div className="timeline-year">
-                {item.year}
-              </div>
+              <div className="timeline-year">{item.year}</div>
 
               <div className="timeline-content">
                 <h3>{item.title}</h3>

@@ -22,25 +22,30 @@ export default function Future() {
             </p>
 
             <h2 className="future-title">
-              Todas estas linguagens
+              Todas estas experiências
               <span> convergem aqui.</span>
             </h2>
 
             <p className="future-text">
-              Informação, cultura, escrita, gastronomia, comunicação e
-              tecnologia nunca foram áreas isoladas. Foram diferentes formas
-              de criar, organizar, comunicar e resolver problemas.
+              A organização da informação, a comunicação, a criatividade e a
+              tecnologia nunca foram áreas independentes no meu percurso.
+              Representam diferentes formas de compreender problemas,
+              estruturar conhecimento e desenvolver soluções com impacto.
             </p>
 
             <p className="future-text">
-              O Mestrado em Tecnologia Multimédia representa a oportunidade de
-              aprofundar esta convergência e transformá-la num percurso
-              profissional mais sólido, criativo e orientado para o impacto.
+              O Mestrado em Engenharia Informática e Tecnologia Web representa
+              o passo seguinte desta evolução. Pretendo consolidar competências
+              em engenharia de software, desenvolvimento web, inteligência
+              artificial e sistemas digitais, contribuindo para a criação de
+              aplicações inovadoras, acessíveis e orientadas para as
+              necessidades das pessoas e das organizações.
             </p>
 
             <blockquote className="future-quote">
-              Nunca procurei apenas uma profissão. Procurei sempre novas formas
-              de comunicar.
+              Nunca procurei apenas aprender tecnologia. Procurei compreender
+              como a tecnologia pode melhorar a forma como as pessoas acedem,
+              utilizam e transformam a informação.
             </blockquote>
 
             <div className="future-actions">
@@ -73,14 +78,15 @@ export default function Future() {
 
             <h3>
               Mestrado em
-              <span>Tecnologia Multimédia</span>
+              <span>Engenharia Informática e Tecnologia Web</span>
             </h3>
 
             <div className="future-card-divider" />
 
             <p>
-              Um percurso construído entre conhecimento, criatividade,
-              experiência e tecnologia.
+              Um percurso construído entre conhecimento, inovação,
+              desenvolvimento web e tecnologia, preparado para enfrentar os
+              desafios da transformação digital.
             </p>
 
             <footer className="future-card-footer">

@@ -1,149 +1,290 @@
 /* ======================================================
-   EXPORTAÇÃO / IMPRESSÃO EM PDF
+   PORTFÓLIO — EXPORTAÇÃO PDF A4
+   Versão compacta e segura para impressão
 ====================================================== */
 
 @page {
-    size: A4;
-    margin: 14mm;
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  html {
+    scroll-behavior: auto !important;
   }
-  
-  @media print {
-    html {
-      scroll-behavior: auto;
-    }
-  
-    body {
-      background: #ffffff !important;
-      color: #111827 !important;
-      font-size: 10pt;
-    }
-  
-    .navbar,
-    .hero-scroll,
-    .btn,
-    .future-actions,
-    .project-actions {
-      display: none !important;
-    }
-  
-    .page {
-      overflow: visible;
-    }
-  
-    section,
-    .section {
-      min-height: auto !important;
-      padding: 18mm 0 !important;
-      background: #ffffff !important;
-      color: #111827 !important;
-      break-inside: avoid;
-    }
-  
-    .container {
-      width: 100% !important;
-      max-width: none !important;
-    }
-  
-    h1,
-    h2,
-    h3,
-    h4,
-    strong {
-      color: #111827 !important;
-    }
-  
-    p,
-    span,
-    blockquote {
-      color: #374151 !important;
-    }
-  
-    img {
-      max-height: 150mm;
-      object-fit: contain !important;
-      filter: none !important;
-    }
-  
-    .hero {
-      min-height: auto !important;
-      padding-top: 10mm !important;
-    }
-  
-    .hero-grid,
-    .knowledge-grid,
-    .technology-layout,
-    .future-layout,
-    .project-feature {
-      grid-template-columns: 1fr !important;
-    }
-  
-    .hero-portrait-frame,
-    .knowledge-image,
-    .culture-story,
-    .gastronomy-item,
-    .technology-github,
-    .project-feature,
-    .future-card,
-    .knowledge-card {
-      box-shadow: none !important;
-      border: 1px solid #d1d5db !important;
-      background: #ffffff !important;
-    }
-  
-    .hero-glow,
-    .hero-backdrop,
-    .culture-background-number,
-    .gastronomy-background-number,
-    .technology-background-number,
-    .projects-background-number,
-    .timeline-background-number,
-    .future-background-number,
-    .project-visual-glow,
-    .technology-github-glow {
-      display: none !important;
-    }
-  
-    .hero-title-accent,
-    .knowledge-title span,
-    .culture-title span,
-    .gastronomy-title span,
-    .technology-title span,
-    .projects-title span,
-    .timeline-title span,
-    .future-title span,
-    .chapter-divider-title,
-    .chapter-divider-number {
-      color: #9a6b17 !important;
-    }
-  
-    .culture-editorial-grid,
-    .gastronomy-gallery {
-      display: block !important;
-    }
-  
-    .culture-story,
-    .gastronomy-item {
-      min-height: 90mm !important;
-      margin-bottom: 8mm;
-      page-break-inside: avoid;
-    }
-  
-    .timeline-item {
-      grid-template-columns: 28mm 1fr !important;
-      page-break-inside: avoid;
-    }
-  
-    .timeline-marker {
-      display: none !important;
-    }
-  
-    a {
-      color: #111827 !important;
-      text-decoration: none !important;
-    }
-  
-    * {
-      animation: none !important;
-      transition: none !important;
-    }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
   }
+
+  body {
+    color: #111827 !important;
+    font-size: 9.5pt !important;
+    line-height: 1.42 !important;
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  /* Não interfere com o CV nem com a Carta */
+  body:has(.cv-page) .page,
+  body:has(.letter-page) .page {
+    display: none !important;
+  }
+
+  .navbar,
+  .hero-scroll,
+  .hero-actions,
+  .btn,
+  .future-actions,
+  .project-actions,
+  .chapter-divider-number,
+  .hero-glow,
+  .hero-backdrop,
+  .culture-background-number,
+  .gastronomy-background-number,
+  .technology-background-number,
+  .projects-background-number,
+  .timeline-background-number,
+  .future-background-number,
+  .project-visual-glow,
+  .technology-github-glow {
+    display: none !important;
+  }
+
+  .page {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .page section,
+  .page .section {
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 7mm 0 !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .container {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  strong {
+    color: #111827 !important;
+  }
+
+  h1 {
+    font-size: 28pt !important;
+    line-height: 1 !important;
+  }
+
+  h2 {
+    font-size: 20pt !important;
+    line-height: 1.08 !important;
+  }
+
+  h3 {
+    font-size: 13pt !important;
+  }
+
+  p,
+  span,
+  li,
+  blockquote {
+    color: #374151 !important;
+  }
+
+  a {
+    color: #111827 !important;
+    text-decoration: none !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    max-height: 75mm !important;
+    object-fit: contain !important;
+    filter: none !important;
+  }
+
+  /* CAPA */
+  .hero {
+    min-height: 277mm !important;
+    padding: 12mm 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+
+  .hero-grid {
+    display: grid !important;
+    grid-template-columns: 1.2fr 0.8fr !important;
+    gap: 10mm !important;
+    align-items: center !important;
+  }
+
+  .hero-title {
+    font-size: 34pt !important;
+    line-height: 0.95 !important;
+  }
+
+  .hero-title-accent,
+  .knowledge-title span,
+  .culture-title span,
+  .gastronomy-title span,
+  .technology-title span,
+  .projects-title span,
+  .timeline-title span,
+  .future-title span,
+  .chapter-divider-title {
+    color: #9a6b17 !important;
+  }
+
+  .hero-portrait-frame {
+    max-height: 150mm !important;
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+    overflow: hidden !important;
+  }
+
+  .hero-portrait-image {
+    width: 100% !important;
+    height: 150mm !important;
+    max-height: 150mm !important;
+    object-fit: cover !important;
+  }
+
+  /* GRELHAS MAIS COMPACTAS */
+  .knowledge-grid,
+  .technology-layout,
+  .future-layout {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 6mm !important;
+    align-items: start !important;
+  }
+
+  .culture-editorial-grid,
+  .gastronomy-gallery {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5mm !important;
+  }
+
+  .projects-grid,
+  .project-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 5mm !important;
+  }
+
+  .project-feature {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 6mm !important;
+    align-items: start !important;
+  }
+
+  /* CARTÕES */
+  .hero-portrait-frame,
+  .knowledge-image,
+  .knowledge-card,
+  .culture-story,
+  .gastronomy-item,
+  .technology-github,
+  .project-feature,
+  .project-card,
+  .future-card {
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 4mm !important;
+    border: 1px solid #d1d5db !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .culture-story,
+  .gastronomy-item {
+    min-height: 0 !important;
+  }
+
+  .culture-story img,
+  .gastronomy-item img,
+  .knowledge-image img,
+  .project-feature img,
+  .project-card img {
+    width: 100% !important;
+    height: 52mm !important;
+    max-height: 52mm !important;
+    object-fit: cover !important;
+  }
+
+  /* MANIFESTO / CITAÇÕES */
+  blockquote {
+    margin: 4mm 0 !important;
+    padding: 4mm 5mm !important;
+    border-left: 2px solid #c89b3c !important;
+  }
+
+  /* TIMELINE */
+  .timeline-item {
+    display: grid !important;
+    grid-template-columns: 25mm 1fr !important;
+    gap: 5mm !important;
+    padding: 3mm 0 !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .timeline-marker {
+    display: none !important;
+  }
+
+  /* QUEBRAS LÓGICAS */
+  #conhecimento,
+  #cultura,
+  #tecnologia,
+  #percurso {
+    break-before: page !important;
+    page-break-before: always !important;
+  }
+
+  #gastronomia,
+  #projetos,
+  #futuro {
+    break-before: auto !important;
+    page-break-before: auto !important;
+  }
+
+  /* Evita títulos isolados */
+  h1,
+  h2,
+  h3,
+  .section-header,
+  .chapter-divider {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}

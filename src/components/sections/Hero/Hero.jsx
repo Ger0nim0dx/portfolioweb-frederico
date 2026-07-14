@@ -3,8 +3,8 @@ import Container from '../../common/Container'
 
 const disciplines = [
   'Informação',
-  'Cultura',
-  'Gastronomia',
+  'Desenvolvimento Web',
+  'Programação',
   'Tecnologia',
 ]
 
@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="hero-grid">
           <div className="hero-content">
             <p className="hero-eyebrow">
-              Candidatura ao Mestrado em Tecnologia Multimédia
+              Candidatura ao Mestrado em Engenharia Informática e Tecnologia Web
             </p>
 
             <p className="hero-name">
@@ -32,8 +32,10 @@ export default function Hero() {
             </h1>
 
             <p className="hero-intro">
-              Um percurso que cruza conhecimento, narrativa, imagem e tecnologia
-              para criar experiências digitais com significado.
+              Da organização da informação ao desenvolvimento de aplicações web.
+              Um percurso construído entre conhecimento, tecnologia e inovação,
+              orientado para a criação de soluções digitais úteis, acessíveis e
+              centradas nas pessoas.
             </p>
 
             <ul className="hero-disciplines" aria-label="Áreas do percurso">
@@ -64,7 +66,10 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="hero-portrait" aria-label="Retrato de Frederico Sampaio Pinto">
+          <div
+            className="hero-portrait"
+            aria-label="Retrato de Frederico Sampaio Pinto"
+          >
             <div className="hero-portrait-frame">
               <img
                 src="/images/perfil/retrato2.png"
@@ -75,8 +80,8 @@ export default function Hero() {
               <div className="hero-portrait-overlay" aria-hidden="true" />
 
               <div className="hero-portrait-caption">
-                <span>Ciência da Informação</span>
-                <strong>→ Tecnologia Multimédia</strong>
+                <span>Ciências da Informação</span>
+                <strong>→ Engenharia Informática e Tecnologia Web</strong>
               </div>
             </div>
 

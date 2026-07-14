@@ -14,15 +14,15 @@ const skillGroups = [
       ],
     },
     {
-      title: 'Multimédia e Design',
+      title: 'Desenvolvimento Web',
       items: [
+        'React',
+        'Desenvolvimento Front-end',
         'UX/UI',
-        'Storytelling digital',
-        'Design de interfaces',
-        'Comunicação visual',
-        'Fotografia',
-        'Canva',
+        'Arquitetura de Interfaces',
+        'Acessibilidade Web',
         'Figma',
+        'Canva',
       ],
     },
     {
@@ -49,9 +49,9 @@ const skillGroups = [
   const projects = [
     {
       title: 'Da Palavra ao Código',
-      subtitle: 'Portefólio multimédia interativo',
-      technologies: 'React · Vite · UX/UI · Storytelling',
-      text: 'Portefólio digital concebido como uma experiência narrativa, articulando identidade visual, organização da informação, storytelling e desenvolvimento front-end para apresentar um percurso multidisciplinar orientado para a Tecnologia Multimédia.',
+      subtitle: 'Portefólio profissional em React',
+      technologies: 'React · JavaScript · Vite · GitHub',
+      text: 'Portefólio desenvolvido em React para apresentar o meu percurso académico, profissional e tecnológico, evidenciando competências em desenvolvimento web, organização da informação e construção de aplicações digitais.',
       url: 'https://fredericospinto.vercel.app',
     },
     {
@@ -86,7 +86,7 @@ const skillGroups = [
       period: '2022 — 2026',
       role: 'Gestor Operacional',
       organization: 'FredFood',
-      text: 'Gestão operacional e administrativa, fotografia gastronómica, comunicação visual, produção de conteúdos digitais, promoção de produtos e otimização de processos.',
+      text: 'Gestão operacional e administrativa, controlo de stocks e custos, utilização de software de restauração, produção de conteúdos digitais e otimização de processos.',
     },
     {
       period: '2013 — 2015',
@@ -118,7 +118,7 @@ const skillGroups = [
             </h1>
   
             <p className="cv-sidebar-role">
-              Informação · Comunicação · Tecnologia Multimédia
+              Ciências da Informação · Desenvolvimento Web
             </p>
           </div>
   
@@ -179,10 +179,10 @@ const skillGroups = [
         <div className="cv-main">
           <header className="cv-header">
             <p className="cv-header-kicker">
-              Candidatura ao Mestrado em Tecnologia Multimédia
+              Candidatura ao Mestrado em Engenharia Informática e Tecnologia Web
             </p>
   
-            <h2>Transformar conhecimento em experiências digitais.</h2>
+            <h2>Transformar conhecimento em soluções digitais.</h2>
   
             <p className="cv-header-summary">
               Licenciado em Ciências da Informação e da Documentação, com um
@@ -196,33 +196,30 @@ const skillGroups = [
   
             <p>
               A minha formação em Ciências da Informação e da Documentação
-              permitiu-me compreender que organizar informação é criar condições
-              para que o conhecimento seja acessível, compreensível e útil para
-              as pessoas.
+              permitiu-me compreender que organizar informação é estruturar
+              conhecimento e criar condições para que este seja acessível e útil
+              às pessoas.
             </p>
   
             <p>
-              Ao longo dos últimos anos desenvolvi um percurso multidisciplinar
-              que integrou formação profissional, gestão da informação,
-              dinamização cultural, escrita criativa, comunicação digital,
-              fotografia gastronómica e desenvolvimento de aplicações web.
-              Embora distintas, estas experiências tiveram um objetivo comum:
-              transformar conhecimento em experiências significativas através da
-              comunicação, da criatividade e da tecnologia.
+              Ao longo do meu percurso profissional desenvolvi competências em
+              formação, gestão da informação, comunicação, gestão de projetos e
+              desenvolvimento de aplicações web, consolidando uma visão
+              multidisciplinar orientada para a resolução de problemas.
             </p>
   
             <p>
-              Paralelamente, aprofundei competências em desenvolvimento
-              front-end, UX/UI, inteligência artificial e criação de conteúdos
-              digitais, desenvolvendo projetos próprios que conjugam design,
-              narrativa e tecnologia para responder a problemas concretos.
+              Paralelamente, aprofundei competências em React, JavaScript, Python,
+              SQL, Git, desenvolvimento front-end e inteligência artificial,
+              aplicando estes conhecimentos em projetos próprios e soluções
+              digitais.
             </p>
   
             <p>
-              A candidatura ao Mestrado em Tecnologia Multimédia representa a
-              continuidade natural deste percurso. Pretendo consolidar
-              competências técnicas e criativas que me permitam conceber soluções
-              multimédia inovadoras, acessíveis e centradas nas pessoas.
+              A candidatura ao Mestrado em Engenharia Informática e Tecnologia Web
+              representa a continuidade natural deste percurso, permitindo
+              consolidar competências em engenharia de software, desenvolvimento
+              web e tecnologias emergentes.
             </p>
           </section>
   
@@ -295,13 +292,13 @@ const skillGroups = [
             <h3>Percurso em Síntese</h3>
   
             <div className="cv-path">
-              <span>Ciência da Informação</span>
+              <span>Ciências da Informação</span>
               <b>→</b>
-              <span>Cultura e Escrita</span>
+              <span>Comunicação</span>
               <b>→</b>
-              <span>Comunicação e Experiência</span>
+              <span>Desenvolvimento Web</span>
               <b>→</b>
-              <span>Tecnologia Multimédia</span>
+              <span>Engenharia Informática</span>
             </div>
           </section>
   
@@ -309,11 +306,11 @@ const skillGroups = [
             <h3>Áreas de Interesse</h3>
   
             <div className="cv-interest-list">
-              <span>Tecnologia Multimédia</span>
-              <span>UX/UI</span>
-              <span>Storytelling Digital</span>
+              <span>Engenharia de Software</span>
+              <span>Desenvolvimento Web</span>
+              <span>React</span>
               <span>Inteligência Artificial</span>
-              <span>Desenvolvimento Front-end</span>
+              <span>Arquitetura de Aplicações</span>
               <span>Acessibilidade Digital</span>
             </div>
           </section>
@@ -395,8 +392,8 @@ const skillGroups = [
                 projeto editorial dedicado à igualdade de género, cidadania e
                 criatividade. Esta participação permitiu aprofundar competências
                 de escrita criativa, storytelling e comunicação, atualmente
-                aplicadas no desenvolvimento de conteúdos e experiências
-                multimédia.
+                aplicadas no desenvolvimento de conteúdos, interfaces e
+                experiências digitais.
               </p>
             </article>
           </section>
@@ -428,7 +425,7 @@ const skillGroups = [
           <footer className="cv-footer">
             <div>
               <p>Frederico Sampaio Pinto</p>
-              <span>Transformar conhecimento em experiências digitais.</span>
+              <span>Transformar conhecimento em soluções digitais.</span>
             </div>
   
             <a

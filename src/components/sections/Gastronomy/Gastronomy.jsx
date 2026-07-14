@@ -3,18 +3,18 @@ import ChapterDivider from '../../common/ChapterDivider/ChapterDivider'
 
 const gastronomyItems = [
   {
-    title: 'Fotografia gastronómica',
-    text: 'Composição, luz e apresentação como parte essencial da experiência.',
+    title: 'Gestão de stocks',
+    text: 'Responsabilidade pelo controlo de existências, inventários, consumos, reposições e encomendas, com recurso a software de gestão de restauração.',
     image: '/images/gastronomia/burger.png',
   },
   {
-    title: 'Técnica e detalhe',
-    text: 'A cozinha ensinou-me método, planeamento, precisão e criatividade.',
+    title: 'Processos e eficiência',
+    text: 'Planeamento da produção, controlo de custos, redução de desperdícios e otimização de recursos através de procedimentos rigorosos.',
     image: '/images/gastronomia/tempura.png',
   },
   {
-    title: 'FredFood',
-    text: 'Gestão de conteúdos, identidade visual, redes sociais e comunicação de produto.',
+    title: 'Da cozinha ao software',
+    text: 'A experiência na restauração inspirou o desenvolvimento de uma plataforma web para IPSS, integrando refeições, ementas, stocks, custos e automatização com inteligência artificial.',
     image: '/images/fredfood/fredfood.png',
   },
 ]
@@ -30,29 +30,35 @@ export default function Gastronomy() {
         <ChapterDivider
           number="03"
           title="Capítulo III"
-          subtitle="Gastronomia e Experiência"
+          subtitle="Gestão, Processos e Tecnologia"
         />
 
         <div className="gastronomy-layout">
           <header className="gastronomy-header">
             <p className="gastronomy-kicker">
-              Criatividade aplicada ao quotidiano
+              Tecnologia aplicada a problemas reais
             </p>
 
             <h2 className="gastronomy-title">
-              O design também
-              <span> se saboreia.</span>
+              A eficiência também
+              <span> se constrói.</span>
             </h2>
 
             <p className="gastronomy-intro">
-              A gastronomia aproximou-me da imagem, da composição e da
-              experiência do utilizador. Cada prato, fotografia e publicação
-              exigiu método, intenção visual e capacidade de comunicar.
+              A experiência profissional na restauração permitiu-me compreender
+              a importância da organização de processos, da gestão eficiente de
+              recursos e da utilização de sistemas de informação no apoio à
+              tomada de decisão. Para além da componente técnica da cozinha, fui
+              responsável pela gestão de stocks, pelo controlo de consumos e
+              encomendas e pela utilização de software de gestão de restauração.
+              Foi neste contexto que se reforçou o meu interesse pela forma como
+              a tecnologia pode simplificar operações, reduzir desperdícios e
+              apoiar organizações.
             </p>
 
             <blockquote className="gastronomy-quote">
-              Antes de ser provada, uma experiência é vista, interpretada e
-              antecipada.
+              A tecnologia cria valor quando torna os processos mais simples,
+              eficientes e fiáveis.
             </blockquote>
           </header>
 

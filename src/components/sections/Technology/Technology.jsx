@@ -12,8 +12,8 @@ const technologies = [
   'SQL',
   'Git & GitHub',
   'Vite',
-  'Figma',
-  'Canva',
+  'Inteligência Artificial',
+  'Vercel',
 ]
 
 export default function Technology() {
@@ -33,28 +33,38 @@ export default function Technology() {
         <div className="technology-layout">
           <div className="technology-copy">
             <p className="technology-kicker">
-              Da informação à interação
+              Da informação ao desenvolvimento
             </p>
 
             <h2 className="technology-title">
-              Construir também
-              <span> é comunicar.</span>
+              Desenvolver software
+              <span> é resolver problemas.</span>
             </h2>
 
             <p className="technology-intro">
-              A programação tornou-se uma extensão natural do meu percurso.
-              Depois de organizar informação, criar conteúdos e desenvolver
-              experiências para diferentes públicos, surgiu a vontade de
-              transformar ideias em soluções digitais funcionais, acessíveis e
-              centradas nas pessoas.
+              O desenvolvimento web representa a evolução natural do meu
+              percurso. Depois de compreender como a informação é organizada,
+              estruturada e utilizada pelas pessoas, surgiu a vontade de criar
+              aplicações que transformassem esse conhecimento em soluções
+              digitais funcionais, intuitivas e acessíveis.
+            </p>
+
+            <p className="technology-intro">
+              Ao longo dos últimos anos aprofundei competências em React,
+              JavaScript, Python, SQL, Git e desenvolvimento de aplicações web,
+              consolidando uma base técnica que pretendo desenvolver através do
+              Mestrado em Engenharia Informática e Tecnologia Web.
             </p>
 
             <blockquote className="technology-quote">
-              O código é uma linguagem. O seu valor está naquilo que permite
-              compreender, criar e resolver.
+              Programar não é apenas escrever código. É compreender problemas,
+              estruturar soluções e criar tecnologia capaz de gerar impacto.
             </blockquote>
 
-            <div className="technology-stack" aria-label="Tecnologias e ferramentas">
+            <div
+              className="technology-stack"
+              aria-label="Tecnologias e ferramentas"
+            >
               {technologies.map((technology) => (
                 <span key={technology}>
                   {technology}
@@ -71,21 +81,25 @@ export default function Technology() {
                 className="technology-github-image"
               />
 
-              <div className="technology-github-glow" aria-hidden="true" />
+              <div
+                className="technology-github-glow"
+                aria-hidden="true"
+              />
             </div>
 
             <div className="technology-github-content">
               <div className="technology-github-meta">
-                <span>Portefólio técnico</span>
+                <span>Portefólio Técnico</span>
                 <span>GitHub</span>
               </div>
 
-              <h3>Ideias transformadas em projetos.</h3>
+              <h3>Projetos que demonstram evolução contínua.</h3>
 
               <p>
-                Repositórios, experiências e aplicações que documentam a
-                evolução do meu percurso em desenvolvimento web, dados e
-                inteligência artificial.
+                Os repositórios publicados refletem um percurso de aprendizagem
+                consistente em desenvolvimento web, aplicações React,
+                programação, gestão da informação e utilização de tecnologias
+                modernas para responder a problemas concretos.
               </p>
 
               <a

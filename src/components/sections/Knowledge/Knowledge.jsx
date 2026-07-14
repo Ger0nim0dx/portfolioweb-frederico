@@ -3,23 +3,23 @@ import Container from '../../common/Container'
 const knowledgeAreas = [
   {
     number: '01',
-    title: 'Ciência da Informação',
-    text: 'Organização, preservação e acesso ao conhecimento.',
+    title: 'Ciências da Informação',
+    text: 'Organização, estruturação e gestão do conhecimento como base para a transformação digital.',
   },
   {
     number: '02',
-    title: 'Bibliotecas',
-    text: 'Mediação, literacia e relação com diferentes públicos.',
+    title: 'Literacia Digital',
+    text: 'Experiência na mediação da informação, pensamento crítico e utilização das tecnologias em diferentes contextos.',
   },
   {
     number: '03',
-    title: 'Escrita',
-    text: 'Narrativa, criatividade e comunicação de ideias.',
+    title: 'Comunicação',
+    text: 'Capacidade de comunicar ideias complexas de forma clara, acessível e orientada para diferentes públicos.',
   },
   {
     number: '04',
-    title: 'Formação',
-    text: 'Criação de conteúdos e adaptação da mensagem a cada contexto.',
+    title: 'Pensamento Analítico',
+    text: 'A organização da informação desenvolveu competências de análise, resolução de problemas e desenho de soluções.',
   },
 ]
 
@@ -31,14 +31,14 @@ export default function Knowledge() {
           <div className="knowledge-image-wrap">
             <img
               src="/images/biblioteca/biblioteca.jpg"
-              alt="Experiência em contexto de biblioteca"
+              alt="Percurso em Ciências da Informação"
               className="knowledge-image"
             />
 
             <div className="knowledge-image-overlay" />
 
             <p className="knowledge-image-caption">
-              Biblioteca Manuel da Fonseca
+              O início de um percurso ligado ao conhecimento e à informação.
             </p>
           </div>
 
@@ -49,18 +49,21 @@ export default function Knowledge() {
 
             <h2 className="knowledge-title">
               Antes do código,
-              <span> houve livros.</span>
+              <span> aprendi a organizar conhecimento.</span>
             </h2>
 
             <p className="knowledge-intro">
-              Na Ciência da Informação e nas bibliotecas aprendi que organizar
-              conhecimento é criar caminhos, facilitar o acesso e pensar a
-              experiência de quem procura.
+              A Licenciatura em Ciências da Informação e da Documentação deu-me
+              uma base sólida na organização, estruturação e gestão da
+              informação. Aprendi que a tecnologia só cria verdadeiro valor
+              quando torna o conhecimento mais acessível, compreensível e útil
+              para as pessoas.
             </p>
 
             <p className="knowledge-quote">
-              Organizar informação foi a minha primeira forma de construir
-              experiências.
+              Foi na organização da informação que desenvolvi a capacidade de
+              estruturar problemas. Hoje aplico esse mesmo princípio ao
+              desenvolvimento de soluções digitais.
             </p>
 
             <div className="knowledge-areas">

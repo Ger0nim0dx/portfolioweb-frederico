@@ -2,139 +2,181 @@ const letterSections = [
   {
     number: '01',
     keyword: 'Organizar.',
-    title: 'A informação ensinou-me a organizar conhecimento.',
+    title: 'A informação ensinou-me a pensar sistemas.',
     paragraphs: [
       <>
         Licenciei-me em <strong>Ciências da Informação e da Documentação</strong>{' '}
-        pela Universidade Aberta, concluindo a licenciatura com a classificação
-        final de <strong>15 valores</strong>.
+        pela <strong>Universidade Aberta</strong>, concluindo a licenciatura com a
+        classificação final de <strong>15 valores</strong>.
       </>,
       <>
-        Mais do que adquirir conhecimentos técnicos sobre organização, gestão e
-        disseminação da informação, aprendi que a informação só cumpre
-        verdadeiramente o seu propósito quando é acessível, compreensível e útil
-        para quem a utiliza. Esta perspetiva tornou-se a base da minha identidade
-        profissional e continua presente nos projetos que desenvolvo.
+        Para além da formação científica adquirida, este percurso desenvolveu em
+        mim competências de autonomia, organização, gestão do tempo e aprendizagem
+        em regime de ensino a distância. Permitiu-me também adquirir uma experiência
+        sólida na utilização da plataforma <strong>Moodle</strong>, ambiente virtual
+        onde decorreu uma parte essencial do meu percurso académico.
+      </>,
+      <>
+        Durante a licenciatura compreendi que organizar informação significa muito
+        mais do que gerir documentos. Implica analisar estruturas, estabelecer
+        relações entre dados, construir modelos de organização e conceber sistemas
+        capazes de transformar informação em conhecimento acessível, consistente e
+        útil. Hoje reconheço estes princípios como uma base importante para a minha
+        aproximação aos sistemas de informação e à Engenharia Informática.
       </>,
     ],
   },
   {
     number: '02',
-    keyword: 'Comunicar.',
-    title: 'A comunicação ensinou-me a criar significado.',
+    keyword: 'Compreender.',
+    title: 'As pessoas ensinaram-me que a tecnologia começa num problema real.',
     paragraphs: [
       <>
         Enquanto <strong>Técnico Superior de Biblioteca e Documentação</strong>,
-        compreendi a importância de aproximar pessoas, informação e cultura.
-        Mais tarde, como <strong>formador profissional</strong>, desenvolvi
-        recursos pedagógicos, planeei percursos de aprendizagem e adaptei
-        conteúdos a públicos muito diversificados.
+        trabalhei na aproximação entre pessoas, informação e serviços. Mais tarde,
+        como <strong>formador profissional</strong>, desenvolvi recursos pedagógicos,
+        organizei percursos de aprendizagem e adaptei conteúdos a públicos com
+        necessidades muito diferentes.
       </>,
       <>
-        Estas experiências mostraram-me que comunicar eficazmente não significa
-        apenas transmitir informação. Exige compreender quem está do outro lado,
-        estruturar conteúdos com clareza e criar experiências capazes de gerar
-        envolvimento, aprendizagem e sentido.
+        Estas experiências ensinaram-me a escutar, analisar contextos e traduzir
+        necessidades em respostas claras e funcionais. Antes de desenvolver uma
+        aplicação, é necessário compreender quem a vai utilizar, identificar o
+        problema e definir os requisitos que deverão orientar a solução.
+      </>,
+      <>
+        Esta atenção às pessoas permanece central no modo como penso a tecnologia:
+        não como um fim em si mesma, mas como um instrumento para simplificar
+        processos, melhorar serviços e criar valor real para os utilizadores.
       </>,
     ],
   },
   {
     number: '03',
-    keyword: 'Criar.',
-    title: 'A gastronomia ensinou-me a pensar a experiência.',
+    keyword: 'Otimizar.',
+    title: 'A gastronomia ensinou-me a desenhar processos eficientes.',
     paragraphs: [
       <>
-        À primeira vista, a gastronomia poderá parecer distante da Tecnologia
-        Multimédia. Para mim, tornou-se uma das experiências mais importantes na
-        forma como compreendo a relação entre estética, funcionalidade e
-        experiência do utilizador.
+        A formação e a experiência na área da gastronomia reforçaram competências
+        que hoje reconheço como relevantes para o desenvolvimento tecnológico:
+        planeamento, organização de fluxos de trabalho, gestão de recursos, controlo
+        de tempos e capacidade de resposta perante situações imprevistas.
       </>,
       <>
-        Aprendi que uma experiência começa muito antes da utilização. A
-        composição visual, a cor, a organização dos elementos, a fotografia e a
-        narrativa que acompanha um produto influenciam profundamente a sua
-        perceção. Hoje reconheço esses mesmos princípios no design de interfaces,
-        na comunicação visual e na criação de produtos digitais.
+        Numa cozinha profissional, cada elemento depende do funcionamento do conjunto.
+        Um processo mal definido compromete o resultado final; um sistema bem
+        organizado reduz falhas, melhora a eficiência e permite utilizar melhor os
+        recursos disponíveis.
+      </>,
+      <>
+        Esta experiência ensinou-me a observar processos de forma crítica, a
+        identificar pontos de melhoria e a procurar soluções simples para problemas
+        complexos — uma forma de pensar que transportei naturalmente para o desenho
+        e desenvolvimento de aplicações web.
       </>,
     ],
   },
   {
     number: '04',
     keyword: 'Construir.',
-    title: 'O código tornou possível transformar ideias em soluções.',
+    title: 'O software tornou possível transformar necessidades em soluções.',
     paragraphs: [
       <>
-        Paralelamente ao meu percurso profissional, iniciei um processo autónomo
-        de aprendizagem em programação, desenvolvimento web e inteligência
-        artificial. Estudei <strong>HTML, CSS, JavaScript, Python e SQL</strong>,
+        Paralelamente ao meu percurso profissional, iniciei um processo autónomo e
+        contínuo de aprendizagem em programação, desenvolvimento web e inteligência
+        artificial. Estudei <strong>HTML, CSS, JavaScript, React, Python e SQL</strong>,
         complementando estes conhecimentos através de formação certificada na{' '}
         <strong>Santander Open Academy</strong>.
       </>,
       <>
-        Mais importante do que aprender novas tecnologias foi descobrir que o
-        código constitui também uma linguagem de comunicação: uma forma de
-        transformar ideias em soluções concretas, funcionais e centradas nas
-        pessoas.
+        A aprendizagem ganhou verdadeiro significado quando comecei a aplicar estes
+        conhecimentos em projetos concretos, utilizando ferramentas e tecnologias
+        como <strong>Git, GitHub, Vite, Tailwind CSS, Supabase, Vercel</strong> e
+        ambientes de desenvolvimento assistidos por inteligência artificial.
       </>,
       <>
-        Dessa vontade nasceu o desenvolvimento de uma{' '}
-        <strong>plataforma digital de gestão para IPSS</strong>, concebida para
-        apoiar instituições sociais na gestão de refeições, ementas, stocks,
-        custos e relatórios, integrando funcionalidades de automatização com
-        recurso à inteligência artificial.
+        O principal exemplo é uma <strong>plataforma web de gestão para IPSS</strong>,
+        concebida para apoiar instituições sociais na gestão de utentes, refeições,
+        ementas, dietas e alergias, fichas técnicas, stocks, compras, custos, relatórios,
+        documentos e etiquetas. O projeto integra autenticação, base de dados,
+        diferentes perfis de utilização e funcionalidades de automatização com recurso
+        à inteligência artificial.
+      </>,
+      <>
+        O seu desenvolvimento mostrou-me que construir software exige muito mais do
+        que escrever código. Exige analisar requisitos, modelar dados, estruturar
+        componentes, testar decisões, corrigir falhas e pensar continuamente na
+        segurança, na manutenção, na acessibilidade e na evolução futura da solução.
       </>,
     ],
   },
   {
     number: '05',
-    keyword: 'Narrar.',
-    title: 'A escrita deu sentido ao percurso.',
+    keyword: 'Comunicar.',
+    title: 'A escrita ensinou-me a documentar e a dar sentido ao conhecimento.',
     paragraphs: [
       <>
-        A dimensão tecnológica do meu percurso sempre coexistiu com uma forte
-        ligação à escrita, à narrativa e à criação de conteúdos. Sou autor do
-        conto <strong>“A Anita Manda nos Homens”</strong>, publicado na obra{' '}
+        A dimensão tecnológica do meu percurso sempre coexistiu com uma forte ligação
+        à escrita, à narrativa e à criação de conteúdos. Sou autor do conto{' '}
+        <strong>“A Anita Manda nos Homens”</strong>, publicado na obra{' '}
         <em>27 Acrobacias sobre (quase) a mesma coisa</em>, integrada num projeto
-        editorial dedicado à igualdade de género, cidadania e criatividade.
+        editorial dedicado à igualdade de género, à cidadania e à criatividade.
       </>,
       <>
         Desenvolvi igualmente o blogue{' '}
-        <strong>Histórias do Tempo em que a Água Era um Bem Público</strong>,
-        onde explorei narrativas ficcionais e reflexão crítica através da
-        publicação digital.
+        <strong>Histórias do Tempo em que a Água Era um Bem Público</strong>, no qual
+        explorei a publicação digital, a narrativa e a reflexão crítica.
       </>,
       <>
-        Foi precisamente da convergência destas vivências que nasceu o
-        portefólio digital <strong>Da Palavra ao Código</strong>, desenvolvido
-        especificamente para acompanhar esta candidatura. Mais do que um
-        repositório de projetos, procura demonstrar que informação, narrativa,
-        cultura, gastronomia, design e tecnologia podem integrar-se numa
-        identidade coerente.
+        Hoje reconheço a comunicação como uma competência indispensável também na
+        Engenharia Informática: documentar processos, explicar decisões técnicas,
+        estruturar informação, apresentar soluções e colaborar com diferentes
+        intervenientes são condições essenciais para transformar código num produto
+        compreensível, sustentável e útil.
+      </>,
+      <>
+        Foi desta convergência que nasceu o portefólio digital{' '}
+        <strong>Da Palavra ao Código</strong>, desenvolvido para apresentar o meu
+        percurso, os projetos realizados e a evolução de uma identidade que começou
+        na informação e encontrou no software uma nova forma de construir soluções.
       </>,
     ],
   },
   {
     number: '06',
-    keyword: 'Convergir.',
-    title: 'Porque a UTAD.',
+    keyword: 'Evoluir.',
+    title: 'Porque Engenharia Informática e Tecnologia Web.',
     paragraphs: [
       <>
-        Ao analisar o Mestrado em Tecnologia Multimédia reconheci o tipo de
-        formação que procuro: uma abordagem interdisciplinar capaz de articular
-        desenvolvimento tecnológico, comunicação multimédia, imagem,
-        criatividade, projeto e experiência do utilizador.
+        A experiência prática permitiu-me desenvolver projetos e adquirir competências
+        relevantes, mas também tornou mais clara a necessidade de consolidar esse
+        percurso através de uma formação científica e tecnológica mais profunda.
+        Pretendo compreender melhor os princípios que sustentam a engenharia de
+        software, a arquitetura de aplicações, os sistemas de informação, as bases de
+        dados e o desenvolvimento de soluções web robustas, seguras e escaláveis.
       </>,
       <>
-        Não procuro apenas adquirir novas competências técnicas. Pretendo
-        integrar um contexto académico que desafie a minha forma de pensar,
-        estimule a experimentação, a investigação e a criação de soluções
-        inovadoras, acessíveis e socialmente relevantes.
+        O <strong>Mestrado em Engenharia Informática e Tecnologia Web</strong>{' '}
+        representa, por isso, a evolução natural do caminho que tenho vindo a construir.
+        Não procuro apenas aprender novas tecnologias: pretendo adquirir fundamentos,
+        métodos e capacidade crítica que me permitam tomar melhores decisões técnicas,
+        desenvolver projetos mais exigentes e transformar protótipos funcionais em
+        soluções sustentáveis.
       </>,
       <>
-        A escolha da <strong>Universidade de Trás-os-Montes e Alto Douro</strong>{' '}
-        possui igualmente um significado pessoal. Enquanto transmontano,
-        reconheço o papel que a instituição desempenha no desenvolvimento
-        científico, tecnológico e social da região.
+        A colaboração entre a{' '}
+        <strong>Universidade de Trás-os-Montes e Alto Douro</strong> e a{' '}
+        <strong>Universidade Aberta</strong> reforça particularmente a minha motivação.
+        Tendo concluído a licenciatura na Universidade Aberta, conheço a sua metodologia
+        pedagógica, estou familiarizado com a plataforma Moodle e possuo experiência na
+        gestão autónoma e rigorosa de um percurso académico em ambiente digital.
+      </>,
+      <>
+        Enquanto transmontano, valorizo igualmente o contributo da UTAD para o
+        desenvolvimento científico e tecnológico da região. Encontro nesta parceria o
+        contexto ideal para unir a experiência de aprendizagem que já possuo à formação
+        avançada de que necessito para prosseguir o meu percurso na área da Engenharia
+        Informática e da Tecnologia Web.
       </>,
     ],
   },
@@ -183,29 +225,29 @@ export default function MotivationLetter() {
 
             <div className="letter-cover-meta">
               <strong>Carta de Motivação</strong>
-              <span>Mestrado em Tecnologia Multimédia</span>
-              <span>UTAD · 2026</span>
+              <span>Mestrado em Engenharia Informática e Tecnologia Web</span>
+              <span>UTAD · Universidade Aberta · 2026</span>
             </div>
           </header>
 
           <div className="letter-cover-grid">
             <div className="letter-cover-copy">
               <p className="letter-kicker">
-                Candidatura ao Mestrado em Tecnologia Multimédia
+                Candidatura ao Mestrado em Engenharia Informática e Tecnologia Web
               </p>
 
               <h1>
                 Da Informação
-                <span>à Experiência Digital.</span>
+                <span>à Engenharia de Soluções.</span>
               </h1>
 
               <blockquote className="letter-cover-quote">
                 <p>
-                  Há percursos que parecem feitos de mudanças. O meu nunca
-                  mudou.
+                  A tecnologia não começa no código. Começa na compreensão dos
+                  problemas.
                 </p>
 
-                <strong>Apenas mudaram as ferramentas.</strong>
+                <strong>O código transforma essa compreensão em soluções.</strong>
               </blockquote>
             </div>
 
@@ -224,7 +266,7 @@ export default function MotivationLetter() {
 
           <footer className="letter-cover-footer">
             <span>Carta de Motivação</span>
-            <span>Universidade de Trás-os-Montes e Alto Douro</span>
+            <span>UTAD · Universidade Aberta</span>
           </footer>
         </section>
 
@@ -239,18 +281,20 @@ export default function MotivationLetter() {
           </header>
 
           <div className="letter-salutation">
-            <p>Exmo. Júri do Mestrado em Tecnologia Multimédia,</p>
+            <p>
+              Exmo. Júri do Mestrado em Engenharia Informática e Tecnologia Web,
+            </p>
           </div>
 
           <div className="letter-introduction-block">
             <p>
-              Ao longo dos últimos anos fui mudando as ferramentas com que
-              procuro responder à mesma questão:
+              Ao longo do meu percurso académico e profissional, fui descobrindo
+              que áreas aparentemente distintas partilhavam o mesmo propósito:
             </p>
 
             <strong>
-              Como transformar conhecimento em experiências capazes de criar
-              valor para as pessoas?
+              compreender problemas, organizar conhecimento e desenvolver soluções
+              capazes de gerar impacto real.
             </strong>
           </div>
 
@@ -265,19 +309,23 @@ export default function MotivationLetter() {
               07
             </span>
 
+            <div className="letter-conclusion-content">
             <p>
-              Não considero este mestrado um ponto de chegada. Considero-o a
-              etapa que permitirá transformar um percurso multidisciplinar numa
-              especialização sólida, capaz de unir conhecimento, criatividade e
-              inovação na construção de experiências digitais com verdadeiro
-              impacto.
+              Não procuro mudar de área. Procuro consolidar um percurso que me
+              conduziu, de forma progressiva e consciente, da organização da
+              informação ao desenvolvimento de software. A formação, a gastronomia,
+              a escrita e os projetos digitais contribuíram para construir uma forma
+              de pensar assente na análise, na organização, na criatividade e na
+              resolução de problemas.
             </p>
 
             <p>
-              Transformar conhecimento em experiências digitais deixou de ser
-              apenas um interesse. Tornou-se a forma como escolhi construir o
-              meu percurso.
+              Considero este mestrado a oportunidade de transformar experiência
+              prática e aprendizagem autónoma numa formação científica sólida,
+              permitindo-me conceber soluções tecnológicas mais robustas, acessíveis,
+              seguras e com verdadeiro impacto na sociedade.
             </p>
+            </div>
           </section>
 
           <section className="letter-portfolio-callout">
@@ -287,8 +335,8 @@ export default function MotivationLetter() {
               <h2>Da Palavra ao Código</h2>
 
               <p>
-                Uma experiência interativa que apresenta o percurso, os projetos
-                e a visão que sustentam esta candidatura.
+                Uma experiência interativa que apresenta o percurso, os projetos e
+                a visão tecnológica que sustentam esta candidatura.
               </p>
             </div>
 
@@ -314,7 +362,7 @@ export default function MotivationLetter() {
 
             <div className="letter-signature-mark">
               <span>FSP</span>
-              <p>Da Informação à Experiência Digital.</p>
+              <p>Da Informação à Engenharia de Soluções.</p>
             </div>
           </footer>
         </section>

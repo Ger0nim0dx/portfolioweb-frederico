@@ -1,398 +1,280 @@
 /* ======================================================
-   CV — EXPORTAÇÃO A4
+   CV — EXPORTAÇÃO PDF A4
 ====================================================== */
 
 @page {
-    size: A4 portrait;
-    margin: 0;
-  }
-  
-  @media print {
-    html,
-    body {
-      width: 210mm !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      background: #ffffff !important;
-    }
-  
-    body {
-      print-color-adjust: exact !important;
-      -webkit-print-color-adjust: exact !important;
-    }
-  
-    .cv-page {
-      width: 210mm !important;
-      min-height: auto !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      overflow: visible !important;
-      background: #ffffff !important;
-    }
-  
-    .cv-toolbar {
-      display: none !important;
-    }
-  
-    /* Anula as regras genéricas do print.css do portefólio */
-  
-    .cv-page section,
-    .cv-page .section {
-      width: auto !important;
-      min-height: 0 !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      color: inherit !important;
-      background: transparent !important;
-      break-inside: auto !important;
-    }
-  
-    .cv-sheet {
-      display: grid !important;
-      grid-template-columns: 64mm 146mm !important;
-  
-      width: 210mm !important;
-      height: 297mm !important;
-      min-height: 297mm !important;
-      max-height: 297mm !important;
-  
-      margin: 0 !important;
-      padding: 0 !important;
-  
-      overflow: hidden !important;
-  
-      background: #f8f9fb !important;
-      box-shadow: none !important;
-  
-      break-after: page !important;
-      page-break-after: always !important;
-      break-inside: avoid !important;
-      page-break-inside: avoid !important;
-    }
-  
-    .cv-sheet:last-child {
-      break-after: auto !important;
-      page-break-after: auto !important;
-    }
-  
-    .cv-sidebar {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 1.7rem !important;
-  
-      height: 297mm !important;
-      padding: 15mm 9mm !important;
-  
-      background: #123f4d !important;
-      color: #f8fafc !important;
-  
-      print-color-adjust: exact !important;
-      -webkit-print-color-adjust: exact !important;
-    }
-  
-    .cv-main {
-      height: 297mm !important;
-      padding: 15mm 14mm !important;
-      overflow: hidden !important;
-      background: #f8f9fb !important;
-    }
-  
-    .cv-sidebar *,
-    .cv-sidebar p,
-    .cv-sidebar a,
-    .cv-sidebar strong {
-      color: rgba(248, 250, 252, 0.9) !important;
-    }
-  
-    .cv-sidebar-label,
-    .cv-sidebar-section h2,
-    .cv-sidebar-skill-group h3 {
-      color: #c89b3c !important;
-    }
-  
-    .cv-sidebar-name {
-      color: #ffffff !important;
-    }
-  
-    .cv-header h2,
-    .cv-page-two-header h2,
-    .cv-section h3,
-    .cv-project h4,
-    .cv-publication h4,
-    .cv-experience h4,
-    .cv-education-heading h4 {
-      color: #0b1020 !important;
-    }
-  
-    .cv-header-kicker,
-    .cv-section > h3,
-    .cv-project-link {
-      color: #9a6b17 !important;
-    }
-  
-    .cv-main p,
-    .cv-main span {
-      color: #4b5563 !important;
-    }
-  
-    .cv-education-feature,
-    .cv-project,
-    .cv-publication,
-    .cv-experience,
-    .cv-sidebar-section,
-    .cv-sidebar-skill-group {
-      break-inside: avoid !important;
-      page-break-inside: avoid !important;
-    }
-  
-    .cv-path span,
-    .cv-interest-list span {
-      background: #edf0f4 !important;
-      color: #334155 !important;
-    }
-  
-    .cv-header,
-    .cv-page-two-header {
-      margin-bottom: 1.7rem !important;
-      padding-bottom: 1.3rem !important;
-    }
-  
-    .cv-section {
-      margin-bottom: 1.55rem !important;
-    }
-  
-    .cv-projects,
-    .cv-experience-list {
-      display: grid !important;
-    }
-  
-    .cv-project-heading,
-    .cv-experience-heading,
-    .cv-education-heading,
-    .cv-footer {
-      display: flex !important;
-      flex-direction: row !important;
-    }
-  
-    .cv-background-number,
-    .navbar,
-    .hero-scroll {
-      display: none !important;
-    }
-  
-    a {
-      color: inherit !important;
-      text-decoration: none !important;
-    }
-  
-    img {
-      max-height: none !important;
-      filter: none !important;
-    }
-  
-    * {
-      animation: none !important;
-      transition: none !important;
-    }
-  }/* ======================================================
-   COMPACTAÇÃO DA SEGUNDA PÁGINA
-====================================================== */
+  size: A4 portrait;
+  margin: 0;
+}
 
 @media print {
-    .cv-sheet,
-    .cv-sidebar,
-    .cv-main {
-      box-sizing: border-box !important;
-    }
-  
-    .cv-sidebar {
-      gap: 1.15rem !important;
-      padding: 11mm 8mm !important;
-    }
-  
-    .cv-main {
-      padding: 10mm 12mm !important;
-    }
-  
-    .cv-page-two-header {
-      margin-bottom: 0.9rem !important;
-      padding-bottom: 0.8rem !important;
-    }
-  
-    .cv-page-two-header h2 {
-      margin-top: 0.4rem !important;
-      font-size: 2rem !important;
-      line-height: 0.95 !important;
-    }
-  
-    .cv-sheet-second .cv-section {
-      margin-bottom: 0.8rem !important;
-    }
-  
-    .cv-sheet-second .cv-section > h3 {
-      margin-bottom: 0.45rem !important;
-      font-size: 0.62rem !important;
-    }
-  
-    .cv-projects,
-    .cv-experience-list {
-      gap: 0.45rem !important;
-    }
-  
-    .cv-project,
-    .cv-publication,
-    .cv-experience {
-      padding-bottom: 0.48rem !important;
-    }
-  
-    .cv-project-heading,
-    .cv-experience-heading {
-      margin-bottom: 0.25rem !important;
-    }
-  
-    .cv-project h4,
-    .cv-publication h4,
-    .cv-experience h4 {
-      margin-bottom: 0.12rem !important;
-      font-size: 0.76rem !important;
-    }
-  
-    .cv-project-heading > div > p,
-    .cv-experience-heading > div > p,
-    .cv-project-heading > span,
-    .cv-experience-heading > span {
-      font-size: 0.56rem !important;
-    }
-  
-    .cv-project > p,
-    .cv-publication p,
-    .cv-experience > p {
-      font-size: 0.66rem !important;
-      line-height: 1.42 !important;
-    }
-  
-    .cv-project-link {
-      margin-top: 0.2rem !important;
-      font-size: 0.58rem !important;
-    }
-  
-    .cv-sheet-second .cv-sidebar-section {
-      gap: 0.25rem !important;
-    }
-  
-    .cv-sheet-second .cv-sidebar-section h2 {
-      margin-bottom: 0.18rem !important;
-      font-size: 0.6rem !important;
-    }
-  
-    .cv-sheet-second .cv-sidebar-section p,
-    .cv-sheet-second .cv-sidebar-section strong {
-      font-size: 0.64rem !important;
-      line-height: 1.35 !important;
-    }
-  
-    .cv-footer {
-      margin-top: 0.65rem !important;
-      padding-top: 0.55rem !important;
-    }
+  html,
+  body {
+    width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
   }
 
-/* ======================================================
-   AJUSTE DA FORMAÇÃO COMPLEMENTAR — IMPRESSÃO
-====================================================== */
-
-@media print {
-  .cv-training-section {
-    margin-bottom: 0.8rem !important;
+  body {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
   }
 
-  .cv-training-list {
+  .navbar,
+  .letter-print-button,
+  .cv-toolbar {
+    display: none !important;
+  }
+
+  .cv-page {
+    width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .cv-sheet {
     display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    column-gap: 0.75rem !important;
-    row-gap: 0 !important;
-    margin-top: 0.45rem !important;
-    padding-left: 0.55rem !important;
-    border-left: 2px solid #c89b3c !important;
+    grid-template-columns: 62mm 1fr !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    max-height: 297mm !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    background: #f8f9fb !important;
+    box-shadow: none !important;
+    break-after: page !important;
+    page-break-after: always !important;
   }
 
-  .cv-training-item {
-    position: relative !important;
-    min-width: 0 !important;
-    padding: 0.28rem 0.1rem 0.32rem 0.55rem !important;
-    border-bottom: 1px solid #e5e9ef !important;
+  .cv-sheet:last-child {
+    break-after: auto !important;
+    page-break-after: auto !important;
+  }
+
+  .cv-sidebar {
+    gap: 4.2mm !important;
+    padding: 12mm 7.5mm !important;
+    background:
+      linear-gradient(
+        180deg,
+        #123f4d 0%,
+        #0f3541 100%
+      ) !important;
+  }
+
+  .cv-identity {
+    padding-bottom: 4mm !important;
+  }
+
+  .cv-sidebar-label,
+  .cv-sidebar-section h2,
+  .cv-header-kicker,
+  .cv-section > h3 {
+    font-size: 0.55rem !important;
+    letter-spacing: 0.18em !important;
+  }
+
+  .cv-sidebar-name {
+    margin-top: 3mm !important;
+    font-size: 1.52rem !important;
+    line-height: 1.02 !important;
+  }
+
+  .cv-sidebar-role {
+    margin-top: 3mm !important;
+    font-size: 0.59rem !important;
+    line-height: 1.42 !important;
+  }
+
+  .cv-sidebar-section {
+    gap: 1.25mm !important;
+  }
+
+  .cv-sidebar-section h2 {
+    margin-bottom: 1.5mm !important;
+  }
+
+  .cv-sidebar-section p,
+  .cv-sidebar-section a,
+  .cv-sidebar-section strong {
+    font-size: 0.60rem !important;
+    line-height: 1.36 !important;
+  }
+
+  .cv-sidebar-skills {
+    gap: 3mm !important;
+  }
+
+  .cv-sidebar-skill-group {
+    padding-bottom: 2.4mm !important;
+  }
+
+  .cv-sidebar-skill-group h3 {
+    margin-bottom: 1mm !important;
+    font-size: 0.62rem !important;
+  }
+
+  .cv-sidebar-skill-group p {
+    font-size: 0.56rem !important;
+    line-height: 1.38 !important;
+  }
+
+  .cv-main {
+    padding: 11mm 12mm !important;
+  }
+
+  .cv-header,
+  .cv-page-two-header {
+    margin-bottom: 5mm !important;
+    padding-bottom: 4mm !important;
+  }
+
+  .cv-header h2,
+  .cv-page-two-header h2 {
+    margin-top: 2mm !important;
+    font-size: 2.05rem !important;
+    line-height: 0.96 !important;
+  }
+
+  .cv-header-summary {
+    margin-top: 3mm !important;
+    font-size: 0.67rem !important;
+    line-height: 1.46 !important;
+  }
+
+  .cv-section {
+    margin-bottom: 4.2mm !important;
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
-  .cv-training-item:nth-last-child(-n + 2) {
-    border-bottom: 0 !important;
+  .cv-section > h3 {
+    margin-bottom: 2.5mm !important;
   }
 
-  .cv-training-item::before {
-    top: 0.58rem !important;
-    left: -0.22rem !important;
-    width: 0.3rem !important;
-    height: 0.3rem !important;
-    background: #c89b3c !important;
+  .cv-section > p,
+  .cv-publication p,
+  .cv-project > p,
+  .cv-experience > p {
+    font-size: 0.635rem !important;
+    line-height: 1.42 !important;
+  }
+
+  .cv-section > p + p {
+    margin-top: 1.8mm !important;
+  }
+
+  .cv-education-feature {
+    padding: 3.5mm 4mm !important;
+  }
+
+  .cv-education-heading {
+    margin-bottom: 2mm !important;
+  }
+
+  .cv-education-heading h4 {
+    font-size: 0.76rem !important;
+  }
+
+  .cv-education-meta,
+  .cv-education-details p,
+  .cv-education-heading span {
+    font-size: 0.59rem !important;
+  }
+
+  .cv-training-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 2mm !important;
+  }
+
+  .cv-training-item {
+    min-height: 0 !important;
+    padding: 2.2mm 2.8mm !important;
+    border-radius: 2mm !important;
   }
 
   .cv-training-item h4 {
-    margin: 0 0 0.08rem !important;
-    color: #0b1020 !important;
-    font-size: 0.68rem !important;
-    line-height: 1.15 !important;
+    font-size: 0.64rem !important;
   }
 
   .cv-training-item p {
-    margin: 0 !important;
-    color: #64748b !important;
+    font-size: 0.53rem !important;
+  }
+
+  .cv-path,
+  .cv-interest-list {
+    gap: 1.4mm !important;
+  }
+
+  .cv-path span,
+  .cv-interest-list span {
+    padding: 1.6mm 2.4mm !important;
+    font-size: 0.54rem !important;
+  }
+
+  .cv-projects,
+  .cv-experience-list {
+    gap: 2.6mm !important;
+  }
+
+  .cv-project,
+  .cv-publication,
+  .cv-experience {
+    padding-bottom: 2.6mm !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .cv-project-heading,
+  .cv-experience-heading {
+    margin-bottom: 1.4mm !important;
+  }
+
+  .cv-project h4,
+  .cv-publication h4,
+  .cv-experience h4 {
+    margin-bottom: 0.8mm !important;
+    font-size: 0.72rem !important;
+  }
+
+  .cv-project-heading > div > p,
+  .cv-experience-heading > div > p,
+  .cv-project-heading > span,
+  .cv-experience-heading > span,
+  .cv-project-link {
+    font-size: 0.54rem !important;
+  }
+
+  .cv-project-link {
+    margin-top: 1.2mm !important;
+  }
+
+  .cv-footer {
+    margin-top: 5mm !important;
+    padding-top: 3mm !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .cv-footer p {
+    font-size: 0.72rem !important;
+  }
+
+  .cv-footer span,
+  .cv-footer a {
     font-size: 0.56rem !important;
-    line-height: 1.28 !important;
   }
 
-  .cv-sheet-first .cv-section {
-    margin-bottom: 0.9rem !important;
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
   }
 
-  .cv-sheet-first .cv-section > h3 {
-    margin-bottom: 0.5rem !important;
-    font-size: 0.62rem !important;
-  }
-
-  .cv-sheet-first .cv-header {
-    margin-bottom: 1rem !important;
-    padding-bottom: 0.8rem !important;
-  }
-
-  .cv-sheet-first .cv-header h2 {
-    font-size: 2.15rem !important;
-    line-height: 0.96 !important;
-  }
-
-  .cv-sheet-first .cv-header-summary {
-    margin-top: 0.6rem !important;
-    font-size: 0.7rem !important;
-    line-height: 1.5 !important;
-  }
-
-  .cv-sheet-first .cv-purpose p {
-    font-size: 0.69rem !important;
-    line-height: 1.48 !important;
-  }
-
-  .cv-sheet-first .cv-education-feature {
-    padding: 0.7rem 0.8rem !important;
-  }
-
-  .cv-sheet-first .cv-path,
-  .cv-sheet-first .cv-interest-list {
-    gap: 0.3rem !important;
-  }
-
-  .cv-sheet-first .cv-path span,
-  .cv-sheet-first .cv-interest-list span {
-    padding: 0.32rem 0.5rem !important;
-    font-size: 0.56rem !important;
+  * {
+    animation: none !important;
+    transition: none !important;
   }
 }
