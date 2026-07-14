@@ -1,0 +1,604 @@
+/* ======================================================
+   CARTA DE MOTIVAÇÃO — BASE
+====================================================== */
+
+.letter-page {
+    min-height: 100vh;
+    padding: 2rem;
+    background:
+      radial-gradient(
+        circle at 14% 8%,
+        rgba(200, 155, 60, 0.08),
+        transparent 26%
+      ),
+      #e7e9ee;
+    color: #0b1020;
+  }
+  
+  .letter-print-button {
+    position: fixed;
+    top: 1.25rem;
+    right: 1.5rem;
+    z-index: 100;
+    padding: 0.75rem 1.15rem;
+    border: 0;
+    border-radius: 999px;
+    background: #c89b3c;
+    color: #0b1020;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.18);
+    transition:
+      transform 0.25s ease,
+      background 0.25s ease;
+  }
+  
+  .letter-print-button:hover {
+    transform: translateY(-2px);
+    background: #ddb45d;
+  }
+  
+  .letter-document {
+    width: 210mm;
+    margin: 0 auto;
+    background: #f8f9fb;
+    box-shadow: 0 28px 80px rgba(15, 23, 42, 0.18);
+  }
+  
+  /* ======================================================
+     CAPA
+  ====================================================== */
+  
+  .letter-cover {
+    position: relative;
+    display: flex;
+    min-height: 297mm;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 18mm 18mm 14mm;
+    background:
+      radial-gradient(
+        circle at 82% 22%,
+        rgba(200, 155, 60, 0.11),
+        transparent 28%
+      ),
+      #f8f9fb;
+  }
+  
+  .letter-cover-number {
+    position: absolute;
+    top: 12mm;
+    right: 10mm;
+    color: rgba(200, 155, 60, 0.08);
+    font-family: var(--font-heading);
+    font-size: 9rem;
+    font-weight: 900;
+    line-height: 0.8;
+    pointer-events: none;
+    user-select: none;
+  }
+  
+  .letter-cover-header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-bottom: 1.3rem;
+    border-bottom: 1px solid #d9dee6;
+  }
+  
+  .letter-brand span {
+    color: #c89b3c;
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+  }
+  
+  .letter-brand p {
+    margin-top: 0.15rem;
+    color: #64748b;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  
+  .letter-cover-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.2rem;
+    text-align: right;
+  }
+  
+  .letter-cover-meta strong {
+    color: #0b1020;
+    font-size: 0.78rem;
+  }
+  
+  .letter-cover-meta span {
+    color: #64748b;
+    font-size: 0.64rem;
+    line-height: 1.4;
+  }
+  
+  .letter-cover-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 2.75rem;
+  align-items: center;
+  padding-block: 2.8rem;
+}
+  
+  .letter-cover-copy {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+  
+  .letter-kicker {
+    margin-bottom: 1.15rem;
+    color: #c89b3c;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  
+  .letter-cover h1 {
+  width: 100%;
+  max-width: 100%;
+  color: #0b1020;
+  font-family: var(--font-heading);
+  font-size: clamp(3rem, 4.45vw, 4.45rem);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+}
+  
+  .letter-cover h1 span {
+    display: block;
+    color: #c89b3c;
+  }
+  
+  .letter-cover-quote {
+    max-width: 620px;
+    margin-top: 2.4rem;
+    padding: 1.35rem 0 1.35rem 1.45rem;
+    border-left: 3px solid #c89b3c;
+  }
+  
+  .letter-cover-quote p {
+    color: #475569;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    line-height: 1.55;
+  }
+  
+  .letter-cover-quote strong {
+    display: block;
+    margin-top: 0.8rem;
+    color: #0b1020;
+    font-size: 0.92rem;
+    letter-spacing: 0.03em;
+  }
+  
+  .letter-cover-portrait {
+  position: relative;
+  width: 100%;
+  max-width: 240px;
+  min-height: 470px;
+  margin: 0 0 0 auto;
+  overflow: hidden;
+  background: #0b1020;
+}
+  
+  .letter-cover-portrait::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(
+        180deg,
+        transparent 44%,
+        rgba(11, 16, 32, 0.92) 100%
+      );
+  }
+  
+  .letter-cover-portrait img {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(0.88) contrast(1.08);
+}
+  
+  .letter-cover-portrait figcaption {
+    position: absolute;
+    right: 1.4rem;
+    bottom: 1.4rem;
+    left: 1.4rem;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .letter-cover-portrait figcaption strong {
+    color: #ffffff;
+    font-size: 0.88rem;
+  }
+  
+  .letter-cover-portrait figcaption span {
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 0.68rem;
+  }
+  
+  .letter-cover-footer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d9dee6;
+  }
+  
+  .letter-cover-footer span {
+    color: #64748b;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  
+  /* ======================================================
+     CONTEÚDO DA CARTA
+  ====================================================== */
+  
+  .letter-content {
+    padding: 16mm 18mm 18mm;
+    background: #f8f9fb;
+  }
+  
+  .letter-content-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #d9dee6;
+  }
+  
+  .letter-content-header > div p {
+    color: #0b1020;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  
+  .letter-content-header > div span {
+    color: #64748b;
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  
+  .letter-content-header > span {
+    color: rgba(200, 155, 60, 0.18);
+    font-family: var(--font-heading);
+    font-size: 3.6rem;
+    font-weight: 900;
+    line-height: 0.8;
+  }
+  
+  .letter-salutation {
+    margin-top: 2.2rem;
+  }
+  
+  .letter-salutation p {
+    color: #0b1020;
+    font-size: 0.92rem;
+    font-weight: 800;
+  }
+  
+  .letter-introduction-block {
+    max-width: 760px;
+    margin: 1.4rem 0 2.8rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid #d9dee6;
+    border-bottom: 1px solid #d9dee6;
+  }
+  
+  .letter-introduction-block p {
+    color: #64748b;
+    font-size: 0.84rem;
+    line-height: 1.65;
+  }
+  
+  .letter-introduction-block strong {
+    display: block;
+    margin-top: 0.7rem;
+    color: #0b1020;
+    font-family: var(--font-heading);
+    font-size: 1.45rem;
+    line-height: 1.45;
+  }
+  
+  /* ======================================================
+     CAPÍTULOS
+  ====================================================== */
+  
+  .letter-body {
+    display: grid;
+    gap: 2.5rem;
+  }
+  
+  .letter-section {
+    display: grid;
+    grid-template-columns: 54mm minmax(0, 1fr);
+    gap: 1.8rem;
+    align-items: start;
+    padding-bottom: 2.2rem;
+    border-bottom: 1px solid #dfe3e8;
+  }
+  
+  .letter-section-heading span {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #c89b3c;
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+  }
+  
+  .letter-section-keyword {
+    margin-bottom: 0.5rem;
+    color: #c89b3c;
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  
+  .letter-section-heading h2 {
+    color: #0b1020;
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    line-height: 1.2;
+  }
+  
+  .letter-section-content {
+    max-width: 720px;
+  }
+  
+  .letter-section-content p {
+    color: #4b5563;
+    font-size: 0.82rem;
+    line-height: 1.72;
+  }
+  
+  .letter-section-content p + p {
+    margin-top: 0.9rem;
+  }
+  
+  .letter-section-content strong {
+    color: #0b1020;
+  }
+  
+  .letter-section-content em {
+    color: #334155;
+  }
+  
+  /* ======================================================
+     CONCLUSÃO
+  ====================================================== */
+  
+  .letter-conclusion {
+    position: relative;
+    margin-top: 3rem;
+    overflow: hidden;
+    padding: 2rem 2.1rem;
+    border: 1px solid rgba(200, 155, 60, 0.28);
+    background:
+      linear-gradient(
+        135deg,
+        rgba(200, 155, 60, 0.1),
+        rgba(200, 155, 60, 0.02)
+      );
+  }
+  
+  .letter-conclusion-number {
+    position: absolute;
+    top: -1rem;
+    right: 1rem;
+    color: rgba(200, 155, 60, 0.1);
+    font-family: var(--font-heading);
+    font-size: 7rem;
+    font-weight: 900;
+    line-height: 1;
+  }
+  
+  .letter-conclusion p {
+    position: relative;
+    max-width: 760px;
+    color: #334155;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    line-height: 1.55;
+  }
+  
+  .letter-conclusion p + p {
+    margin-top: 1rem;
+    color: #9a6b17;
+  }
+  
+  /* ======================================================
+     PORTFÓLIO
+  ====================================================== */
+  
+  .letter-portfolio-callout {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 2.4rem;
+    padding: 1.6rem 1.8rem;
+    background: #0b1020;
+    color: #ffffff;
+  }
+  
+  .letter-callout-label {
+    margin-bottom: 0.35rem;
+    color: #c89b3c;
+    font-size: 0.64rem;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  
+  .letter-portfolio-callout h2 {
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+  }
+  
+  .letter-portfolio-callout > div > p:last-child {
+    max-width: 520px;
+    margin-top: 0.45rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.76rem;
+    line-height: 1.6;
+  }
+  
+  .letter-portfolio-callout a {
+    flex-shrink: 0;
+    color: #f1c66c;
+    font-size: 0.72rem;
+    font-weight: 800;
+  }
+  
+  /* ======================================================
+     ASSINATURA
+  ====================================================== */
+  
+  .letter-signature {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 2.8rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #d9dee6;
+  }
+  
+  .letter-signature > div:first-child p {
+    margin-bottom: 0.7rem;
+    color: #64748b;
+    font-size: 0.72rem;
+  }
+  
+  .letter-signature strong {
+    display: block;
+    color: #0b1020;
+    font-size: 0.9rem;
+  }
+  
+  .letter-signature > div:first-child span {
+    display: block;
+    margin-top: 0.25rem;
+    color: #64748b;
+    font-size: 0.66rem;
+  }
+  
+  .letter-signature-mark {
+    text-align: right;
+  }
+  
+  .letter-signature-mark span {
+    color: #c89b3c;
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 900;
+  }
+  
+  .letter-signature-mark p {
+    max-width: 220px;
+    color: #64748b;
+    font-size: 0.64rem;
+    line-height: 1.5;
+  }
+  
+  /* ======================================================
+     RESPONSIVIDADE
+  ====================================================== */
+  
+  @media (max-width: 900px) {
+    .letter-page {
+      padding: 0;
+      background: #f8f9fb;
+    }
+  
+    .letter-print-button {
+      position: static;
+      display: block;
+      margin: 1rem;
+    }
+  
+    .letter-document {
+      width: 100%;
+      box-shadow: none;
+    }
+  
+    .letter-cover {
+      min-height: auto;
+      padding: 2rem 1.4rem;
+    }
+  
+    .letter-cover-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .letter-cover-portrait {
+      max-width: 420px;
+      min-height: 420px;
+    }
+  
+    .letter-cover-portrait img {
+      height: 420px;
+    }
+  
+    .letter-cover-header,
+    .letter-cover-footer,
+    .letter-content-header,
+    .letter-portfolio-callout,
+    .letter-signature {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .letter-cover-meta,
+    .letter-signature-mark {
+      align-items: flex-start;
+      text-align: left;
+    }
+  
+    .letter-content {
+      padding: 2rem 1.4rem;
+    }
+  
+    .letter-section {
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+  
+    .letter-portfolio-callout a {
+      margin-top: 0.6rem;
+    }
+  }

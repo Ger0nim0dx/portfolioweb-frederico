@@ -1,0 +1,545 @@
+/* ======================================================
+   CV — BASE
+====================================================== */
+
+.cv-page {
+    min-height: 100vh;
+    padding: 2rem;
+    background: #e7e9ee;
+    color: #111827;
+  }
+  
+  .cv-toolbar {
+    position: sticky;
+    top: 1rem;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: min(210mm, calc(100% - 2rem));
+    margin: 0 auto 1.5rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid rgba(15, 23, 42, 0.1);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+    backdrop-filter: blur(14px);
+  }
+  
+  .cv-toolbar-link,
+  .cv-toolbar-button {
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  
+  .cv-toolbar-link {
+    color: #0b1020;
+  }
+  
+  .cv-toolbar-button {
+    padding: 0.7rem 1.1rem;
+    border: 0;
+    border-radius: 999px;
+    background: #c89b3c;
+    color: #0b1020;
+    cursor: pointer;
+  }
+  
+  /* ======================================================
+     FOLHAS A4
+  ====================================================== */
+  
+  .cv-sheet {
+    display: grid;
+    grid-template-columns: 64mm 1fr;
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 2rem;
+    overflow: hidden;
+    background: #f8f9fb;
+    box-shadow: 0 24px 70px rgba(15, 23, 42, 0.18);
+  }
+  
+  /* ======================================================
+     COLUNA AZUL
+  ====================================================== */
+  
+  .cv-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.7rem;
+    padding: 15mm 9mm;
+    background:
+      linear-gradient(
+        180deg,
+        #123f4d 0%,
+        #0f3541 100%
+      );
+    color: #f8fafc;
+  }
+  
+  .cv-identity {
+    padding-bottom: 1.4rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  
+  .cv-sidebar-label,
+  .cv-sidebar-section h2,
+  .cv-header-kicker,
+  .cv-section > h3 {
+    color: #c89b3c;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  
+  .cv-sidebar-name {
+    margin-top: 0.75rem;
+    color: #ffffff;
+    font-family: var(--font-body);
+    font-size: 1.85rem;
+    line-height: 1.04;
+  }
+  
+  .cv-sidebar-name span {
+    display: block;
+  }
+  
+  .cv-sidebar-role {
+    margin-top: 0.85rem;
+    color: rgba(248, 250, 252, 0.75);
+    font-size: 0.7rem;
+    line-height: 1.55;
+  }
+  
+  .cv-sidebar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.42rem;
+  }
+  
+  .cv-sidebar-section h2 {
+    margin-bottom: 0.35rem;
+  }
+  
+  .cv-sidebar-section p,
+  .cv-sidebar-section a,
+  .cv-sidebar-section strong {
+    color: rgba(248, 250, 252, 0.88);
+    font-size: 0.73rem;
+    line-height: 1.5;
+  }
+  
+  .cv-sidebar-section a:hover {
+    color: #f1c66c;
+  }
+  
+  .cv-sidebar-skills {
+    display: grid;
+    gap: 0.9rem;
+  }
+  
+  .cv-sidebar-skill-group {
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .cv-sidebar-skill-group:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  
+  .cv-sidebar-skill-group h3 {
+    margin-bottom: 0.35rem;
+    color: #f1c66c;
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+  }
+  
+  .cv-sidebar-skill-group p {
+    color: rgba(248, 250, 252, 0.78);
+    font-size: 0.68rem;
+    line-height: 1.55;
+  }
+  
+  /* ======================================================
+     COLUNA BRANCA
+  ====================================================== */
+  
+  .cv-main {
+    padding: 15mm 14mm;
+  }
+  
+  .cv-header,
+  .cv-page-two-header {
+    margin-bottom: 1.7rem;
+    padding-bottom: 1.3rem;
+    border-bottom: 2px solid #d9dee6;
+  }
+  
+  .cv-header h2,
+  .cv-page-two-header h2 {
+    max-width: 700px;
+    margin-top: 0.65rem;
+    color: #0b1020;
+    font-family: var(--font-heading);
+    font-size: 2.55rem;
+    line-height: 0.98;
+  }
+  
+  .cv-header-summary {
+    max-width: 700px;
+    margin-top: 1rem;
+    color: #64748b;
+    font-size: 0.82rem;
+    line-height: 1.65;
+  }
+  
+  .cv-section {
+    margin-bottom: 1.55rem;
+  }
+  
+  .cv-section > h3 {
+    margin-bottom: 0.9rem;
+  }
+  
+  .cv-section > p,
+  .cv-publication p,
+  .cv-project > p,
+  .cv-experience > p {
+    color: #4b5563;
+    font-size: 0.78rem;
+    line-height: 1.6;
+  }
+  
+  .cv-section > p + p {
+    margin-top: 0.62rem;
+  }
+  
+  /* ======================================================
+     FORMAÇÃO
+  ====================================================== */
+  
+  .cv-education-feature {
+    padding: 1rem 1.1rem;
+    border-left: 3px solid #c89b3c;
+    background: #ffffff;
+  }
+  
+  .cv-education-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.7rem;
+  }
+  
+  .cv-education-heading h4 {
+    color: #0b1020;
+    font-size: 0.92rem;
+  }
+  
+  .cv-education-heading p {
+    margin-top: 0.2rem;
+    color: #9a6b17;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+  
+  .cv-education-heading span {
+    flex-shrink: 0;
+    color: #9a6b17;
+    font-size: 0.72rem;
+    font-weight: 800;
+  }
+  
+  .cv-education-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.4rem;
+  }
+  
+  .cv-education-details p {
+    color: #64748b;
+    font-size: 0.72rem;
+  }
+  
+
+
+.cv-education-meta{
+  margin-top:.2rem !important;
+  color:#64748b !important;
+  font-size:.72rem !important;
+  font-weight:600 !important;
+}
+
+.cv-education-meta span{
+  color:#c89b3c;
+  margin:0 .3rem;
+}
+
+.cv-education-grade{
+  flex-shrink:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+}
+
+.cv-education-grade small{
+  margin-bottom:.12rem;
+  color:#64748b;
+  font-size:.58rem;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.cv-education-grade span{
+  color:#9a6b17;
+  font-size:.78rem;
+  font-weight:800;
+}
+
+
+/* ======================================================
+   FORMAÇÃO COMPLEMENTAR
+====================================================== */
+
+.cv-training-section {
+  margin-bottom: 1.15rem;
+}
+
+.cv-training-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.1rem;
+  row-gap: 0;
+  padding-left: 0.85rem;
+  border-left: 3px solid #c89b3c;
+}
+
+.cv-training-item {
+  position: relative;
+  min-width: 0;
+  padding: 0.42rem 0.2rem 0.48rem 0.75rem;
+  border-bottom: 1px solid #e5e9ef;
+}
+
+.cv-training-item:nth-last-child(-n + 2) {
+  border-bottom: 0;
+}
+
+.cv-training-item::before {
+  content: "";
+  position: absolute;
+  top: 0.77rem;
+  left: -0.29rem;
+  width: 0.38rem;
+  height: 0.38rem;
+  border-radius: 50%;
+  background: #c89b3c;
+}
+
+.cv-training-item h4 {
+  margin: 0 0 0.12rem;
+  color: #0b1020;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  line-height: 1.18;
+}
+
+.cv-training-item p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.64rem;
+  line-height: 1.35;
+}
+
+  /* ======================================================
+     PERCURSO E INTERESSES
+  ====================================================== */
+  
+  .cv-path {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  
+  .cv-path span {
+    padding: 0.5rem 0.7rem;
+    border-radius: 999px;
+    background: #edf0f4;
+    color: #334155;
+    font-size: 0.67rem;
+    font-weight: 700;
+  }
+  
+  .cv-path b {
+    color: #c89b3c;
+  }
+  
+  .cv-interest-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  
+  .cv-interest-list span {
+    padding: 0.45rem 0.68rem;
+    border: 1px solid #dfe3e8;
+    border-radius: 999px;
+    color: #475569;
+    font-size: 0.67rem;
+    font-weight: 700;
+  }
+  
+  /* ======================================================
+     PROJETOS
+  ====================================================== */
+  
+  .cv-projects {
+    display: grid;
+    gap: 0.95rem;
+  }
+  
+  .cv-project,
+  .cv-publication,
+  .cv-experience {
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid #dfe3e8;
+  }
+  
+  .cv-project-heading,
+  .cv-experience-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .cv-project h4,
+  .cv-publication h4,
+  .cv-experience h4 {
+    margin-bottom: 0.25rem;
+    color: #0b1020;
+    font-size: 0.88rem;
+  }
+  
+  .cv-project-heading > div > p,
+  .cv-experience-heading > div > p {
+    color: #9a6b17;
+    font-size: 0.68rem;
+    font-weight: 700;
+  }
+  
+  .cv-project-heading > span,
+  .cv-experience-heading > span {
+    max-width: 44%;
+    flex-shrink: 0;
+    color: #64748b;
+    font-size: 0.62rem;
+    font-weight: 700;
+    text-align: right;
+  }
+  
+  .cv-project-link {
+    display: inline-block;
+    margin-top: 0.45rem;
+    color: #9a6b17;
+    font-size: 0.68rem;
+    font-weight: 800;
+  }
+  
+  /* ======================================================
+     EXPERIÊNCIA
+  ====================================================== */
+  
+  .cv-experience-list {
+    display: grid;
+    gap: 0.85rem;
+  }
+  
+  /* ======================================================
+     RODAPÉ
+  ====================================================== */
+  
+  .cv-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid #dfe3e8;
+  }
+  
+  .cv-footer p {
+    color: #0b1020;
+    font-size: 0.78rem;
+    font-weight: 800;
+  }
+  
+  .cv-footer span,
+  .cv-footer a {
+    color: #64748b;
+    font-size: 0.66rem;
+  }
+  
+  /* ======================================================
+     RESPONSIVIDADE
+  ====================================================== */
+  
+  @media (max-width: 900px) {
+    .cv-page {
+      padding: 0;
+      background: #f8f9fb;
+    }
+  
+    .cv-toolbar {
+      position: static;
+      width: auto;
+      margin: 1rem;
+    }
+  
+    .cv-sheet {
+      grid-template-columns: 1fr;
+      width: 100%;
+      min-height: auto;
+      margin: 0;
+      box-shadow: none;
+    }
+  
+    .cv-sidebar,
+    .cv-main {
+      padding: 2rem 1.5rem;
+    }
+  
+
+    .cv-training-list {
+      grid-template-columns: 1fr;
+    }
+
+    .cv-training-item:nth-last-child(-n + 2) {
+      border-bottom: 1px solid #e5e9ef;
+    }
+
+    .cv-training-item:last-child {
+      border-bottom: 0;
+    }
+
+    .cv-project-heading,
+    .cv-experience-heading,
+    .cv-education-heading,
+    .cv-footer {
+      flex-direction: column;
+    }
+  
+    .cv-project-heading > span,
+    .cv-experience-heading > span {
+      max-width: none;
+      text-align: left;
+    }
+  }

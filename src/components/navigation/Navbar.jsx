@@ -117,6 +117,10 @@ export default function Navbar() {
               CV
             </a>
 
+            <a href="/carta" className="navbar-action">
+              Carta de Motivação
+            </a>
+
             <button
               type="button"
               className="navbar-export"

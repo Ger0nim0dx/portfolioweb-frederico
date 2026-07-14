@@ -1,0 +1,304 @@
+/* ======================================================
+   CARTA DE MOTIVAÇÃO — PDF A4
+====================================================== */
+
+@page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  
+  @media print {
+    html,
+    body {
+      width: 210mm !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: #ffffff !important;
+    }
+  
+    body {
+      print-color-adjust: exact !important;
+      -webkit-print-color-adjust: exact !important;
+    }
+  
+    .letter-page {
+      width: 210mm !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: #ffffff !important;
+    }
+  
+    .letter-print-button,
+    .navbar,
+    .cv-toolbar {
+      display: none !important;
+    }
+  
+    .letter-document {
+      width: 210mm !important;
+      margin: 0 !important;
+      background: #f8f9fb !important;
+      box-shadow: none !important;
+    }
+  
+    /* Neutraliza o print.css geral do portefólio */
+    .letter-page section,
+    .letter-page .section {
+      min-height: 0 !important;
+      margin: 0 !important;
+      color: inherit !important;
+    }
+  
+    /* ====================================================
+       CAPA — UMA ÚNICA PÁGINA
+    ==================================================== */
+  
+    .letter-cover {
+      display: grid !important;
+      grid-template-rows: auto 1fr auto !important;
+  
+      width: 210mm !important;
+      height: 297mm !important;
+      min-height: 297mm !important;
+      max-height: 297mm !important;
+  
+      box-sizing: border-box !important;
+      padding: 14mm 16mm 11mm !important;
+      overflow: hidden !important;
+  
+      background:
+        radial-gradient(
+          circle at 82% 22%,
+          rgba(200, 155, 60, 0.11),
+          transparent 28%
+        ),
+        #f8f9fb !important;
+  
+      break-after: page !important;
+      page-break-after: always !important;
+    }
+  
+    .letter-cover-header {
+      display: flex !important;
+      padding-bottom: 7mm !important;
+    }
+  
+    .letter-cover-number {
+      top: 9mm !important;
+      right: 8mm !important;
+      font-size: 7rem !important;
+    }
+  
+    .letter-cover-grid {
+      display: grid !important;
+      grid-template-columns: 1.35fr 0.65fr !important;
+      gap: 16mm !important;
+      align-items: center !important;
+  
+      padding: 8mm 0 6mm !important;
+    }
+  
+    .letter-kicker {
+      margin-bottom: 5mm !important;
+      font-size: 0.58rem !important;
+    }
+  
+    .letter-cover h1 {
+      font-size: 3.35rem !important;
+      line-height: 0.92 !important;
+    }
+  
+    .letter-cover-quote {
+      margin-top: 9mm !important;
+      padding: 5mm 0 5mm 6mm !important;
+    }
+  
+    .letter-cover-quote p {
+      font-size: 0.96rem !important;
+      line-height: 1.45 !important;
+    }
+  
+    .letter-cover-quote strong {
+      margin-top: 4mm !important;
+      font-size: 0.76rem !important;
+    }
+  
+    .letter-cover-portrait {
+      width: 100% !important;
+      max-width: 68mm !important;
+      margin-left: auto !important;
+      min-height: 0 !important;
+      height: 118mm !important;
+      max-height: 118mm !important;
+    }
+  
+    .letter-cover-portrait img {
+      width: 100% !important;
+      height: 118mm !important;
+      max-height: 118mm !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      filter: grayscale(0.88) contrast(1.08) !important;
+    }
+  
+    .letter-cover-portrait figcaption {
+      right: 5mm !important;
+      bottom: 5mm !important;
+      left: 5mm !important;
+    }
+  
+    .letter-cover-portrait figcaption strong {
+      font-size: 0.7rem !important;
+    }
+  
+    .letter-cover-portrait figcaption span {
+      font-size: 0.56rem !important;
+    }
+  
+    .letter-cover-footer {
+      display: flex !important;
+      padding-top: 5mm !important;
+    }
+  
+    /* ====================================================
+       CONTEÚDO
+    ==================================================== */
+  
+    .letter-content {
+      width: 210mm !important;
+      box-sizing: border-box !important;
+      padding: 13mm 16mm 15mm !important;
+      background: #f8f9fb !important;
+    }
+  
+    .letter-content-header {
+      display: flex !important;
+    }
+  
+    .letter-salutation {
+      margin-top: 9mm !important;
+    }
+  
+    .letter-introduction-block {
+      margin: 6mm 0 10mm !important;
+      padding: 6mm 0 !important;
+    }
+  
+    .letter-introduction-block strong {
+      font-size: 1.15rem !important;
+    }
+  
+    .letter-body {
+      gap: 9mm !important;
+    }
+  
+    .letter-section {
+      display: grid !important;
+      grid-template-columns: 43mm minmax(0, 1fr) !important;
+      gap: 9mm !important;
+  
+      padding-bottom: 8mm !important;
+  
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+  
+    .letter-section-keyword {
+      font-size: 1.25rem !important;
+    }
+  
+    .letter-section-heading h2 {
+      font-size: 1.05rem !important;
+    }
+  
+    .letter-section-content p {
+      font-size: 0.72rem !important;
+      line-height: 1.58 !important;
+    }
+  
+    .letter-section-content p + p {
+      margin-top: 4mm !important;
+    }
+  
+    .letter-conclusion,
+    .letter-portfolio-callout,
+    .letter-signature {
+      break-inside: avoid !important;
+      page-break-inside: avoid !important;
+    }
+  
+    .letter-conclusion {
+      margin-top: 10mm !important;
+      padding: 8mm !important;
+    }
+  
+    .letter-conclusion p {
+      font-size: 1rem !important;
+    }
+  
+    .letter-portfolio-callout {
+      display: flex !important;
+      margin-top: 8mm !important;
+      padding: 7mm !important;
+  
+      background: #0b1020 !important;
+      color: #ffffff !important;
+    }
+  
+    .letter-portfolio-callout h2 {
+      color: #ffffff !important;
+    }
+  
+    .letter-callout-label,
+    .letter-portfolio-callout a {
+      color: #f1c66c !important;
+    }
+  
+    .letter-portfolio-callout p {
+      color: rgba(255, 255, 255, 0.72) !important;
+    }
+  
+    .letter-signature {
+      display: flex !important;
+      margin-top: 9mm !important;
+      padding-top: 6mm !important;
+    }
+  
+    a {
+      color: inherit !important;
+      text-decoration: none !important;
+    }
+  
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+  @media print {
+    .letter-conclusion {
+      position: relative !important;
+      padding-right: 24mm !important;
+    }
+  
+    .letter-conclusion-number {
+      top: 3mm !important;
+      right: 5mm !important;
+      color: rgba(200, 155, 60, 0.10) !important;
+      font-size: 5rem !important;
+      line-height: 1 !important;
+      z-index: 0 !important;
+    }
+  
+    .letter-conclusion p {
+      position: relative !important;
+      z-index: 1 !important;
+    }
+  
+    .letter-portfolio-callout {
+      margin-top: 7mm !important;
+    }
+  
+    .letter-signature {
+      margin-top: 8mm !important;
+    }
+  }

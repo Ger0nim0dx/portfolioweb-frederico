@@ -51,6 +51,10 @@ export default function Hero() {
                 Ver CV
               </Button>
 
+              <Button href="/carta" variant="secondary">
+                Carta de Motivação
+              </Button>
+
               <Button
                 href="https://github.com/Ger0nim0dx"
                 variant="secondary"

@@ -1,5 +1,7 @@
 import Navbar from './components/navigation/Navbar'
 import Page from './layout/Page'
+import CVPage from './components/cv/CVPage'
+import MotivationLetter from './components/letter/MotivationLetter'
 
 import Hero from './components/sections/Hero/Hero'
 import Knowledge from './components/sections/Knowledge/Knowledge'
@@ -11,7 +13,7 @@ import Projects from './components/sections/Projects/Projects'
 import Timeline from './components/sections/Timeline/Timeline'
 import Future from './components/sections/Future/Future'
 
-export default function App() {
+function Portfolio() {
   return (
     <>
       <Navbar />
@@ -29,4 +31,18 @@ export default function App() {
       </Page>
     </>
   )
+}
+
+export default function App() {
+  const currentPath = window.location.pathname.replace(/\/+$/, '') || '/'
+
+  if (currentPath === '/cv') {
+    return <CVPage />
+  }
+
+  if (currentPath === '/carta') {
+    return <MotivationLetter />
+  }
+
+  return <Portfolio />
 }
